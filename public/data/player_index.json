@@ -5,7 +5,7 @@
     "start": "1985-86",
     "end": "2000-01",
     "total_pts": 12331,
-    "total_min": 36554.0,
+    "total_min": 36552.0,
     "is_star": true
   },
   {
@@ -32,7 +32,7 @@
     "start": "2000-01",
     "end": "2002-03",
     "total_pts": 442,
-    "total_min": 1243.0,
+    "total_min": 1242.0,
     "is_star": false
   },
   {
@@ -176,7 +176,7 @@
     "start": "1994-95",
     "end": "2006-07",
     "total_pts": 5871,
-    "total_min": 19157.0,
+    "total_min": 19169.0,
     "is_star": false
   },
   {
@@ -221,7 +221,7 @@
     "start": "1993-94",
     "end": "2007-08",
     "total_pts": 4120,
-    "total_min": 12001.0,
+    "total_min": 12005.0,
     "is_star": false
   },
   {
@@ -284,7 +284,7 @@
     "start": "2002-03",
     "end": "2002-03",
     "total_pts": 30,
-    "total_min": 111.0,
+    "total_min": 110.0,
     "is_star": false
   },
   {
@@ -293,7 +293,7 @@
     "start": "1992-93",
     "end": "2000-01",
     "total_pts": 3107,
-    "total_min": 10336.0,
+    "total_min": 10347.0,
     "is_star": false
   },
   {
@@ -365,7 +365,7 @@
     "start": "1997-98",
     "end": "2008-09",
     "total_pts": 2989,
-    "total_min": 13059.0,
+    "total_min": 13064.0,
     "is_star": false
   },
   {
@@ -374,7 +374,7 @@
     "start": "1993-94",
     "end": "1998-99",
     "total_pts": 21,
-    "total_min": 97.0,
+    "total_min": 98.0,
     "is_star": false
   },
   {
@@ -437,7 +437,7 @@
     "start": "1999-00",
     "end": "2007-08",
     "total_pts": 1919,
-    "total_min": 8002.0,
+    "total_min": 7978.0,
     "is_star": false
   },
   {
@@ -581,7 +581,7 @@
     "start": "2004-05",
     "end": "2017-18",
     "total_pts": 14343,
-    "total_min": 26298.0,
+    "total_min": 26292.0,
     "is_star": true
   },
   {
@@ -689,7 +689,7 @@
     "start": "1995-96",
     "end": "2006-07",
     "total_pts": 5094,
-    "total_min": 13776.0,
+    "total_min": 13781.0,
     "is_star": false
   },
   {
@@ -1067,7 +1067,7 @@
     "start": "1993-94",
     "end": "2004-05",
     "total_pts": 14551,
-    "total_min": 28310.0,
+    "total_min": 28311.0,
     "is_star": true
   },
   {
@@ -1094,7 +1094,7 @@
     "start": "1996-97",
     "end": "2009-10",
     "total_pts": 24368,
-    "total_min": 37580.0,
+    "total_min": 37591.0,
     "is_star": true
   },
   {
@@ -1166,7 +1166,7 @@
     "start": "1992-93",
     "end": "2007-08",
     "total_pts": 14311,
-    "total_min": 25977.0,
+    "total_min": 25975.0,
     "is_star": true
   },
   {
@@ -1193,7 +1193,7 @@
     "start": "2001-02",
     "end": "2003-04",
     "total_pts": 186,
-    "total_min": 522.0,
+    "total_min": 519.0,
     "is_star": false
   },
   {
@@ -1283,7 +1283,7 @@
     "start": "1997-98",
     "end": "2006-07",
     "total_pts": 4161,
-    "total_min": 12610.0,
+    "total_min": 12617.0,
     "is_star": false
   },
   {
@@ -1292,7 +1292,7 @@
     "start": "1996-97",
     "end": "2003-04",
     "total_pts": 204,
-    "total_min": 971.0,
+    "total_min": 965.0,
     "is_star": false
   },
   {
@@ -1301,7 +1301,7 @@
     "start": "2002-03",
     "end": "2015-16",
     "total_pts": 15994,
-    "total_min": 26252.0,
+    "total_min": 26249.0,
     "is_star": true
   },
   {
@@ -1373,7 +1373,7 @@
     "start": "2004-05",
     "end": "2020-21",
     "total_pts": 4574,
-    "total_min": 15089.0,
+    "total_min": 15093.0,
     "is_star": false
   },
   {
@@ -1391,7 +1391,7 @@
     "start": "1998-99",
     "end": "1999-00",
     "total_pts": 120,
-    "total_min": 304.0,
+    "total_min": 303.0,
     "is_star": false
   },
   {
@@ -1409,7 +1409,7 @@
     "start": "2004-05",
     "end": "2007-08",
     "total_pts": 219,
-    "total_min": 818.0,
+    "total_min": 813.0,
     "is_star": false
   },
   {
@@ -1445,7 +1445,7 @@
     "start": "2004-05",
     "end": "2011-12",
     "total_pts": 20,
-    "total_min": 72.0,
+    "total_min": 71.0,
     "is_star": false
   },
   {
@@ -1454,7 +1454,7 @@
     "start": "2004-05",
     "end": "2022-23",
     "total_pts": 13968,
-    "total_min": 39509.0,
+    "total_min": 39502.0,
     "is_star": true
   },
   {
@@ -1490,7 +1490,7 @@
     "start": "1999-00",
     "end": "2015-16",
     "total_pts": 16278,
-    "total_min": 40268.0,
+    "total_min": 40273.0,
     "is_star": false
   },
   {
@@ -1571,7 +1571,7 @@
     "start": "2001-02",
     "end": "2014-15",
     "total_pts": 9431,
-    "total_min": 23918.0,
+    "total_min": 23935.0,
     "is_star": true
   },
   {
@@ -1589,7 +1589,7 @@
     "start": "2004-05",
     "end": "2011-12",
     "total_pts": 5415,
-    "total_min": 12016.0,
+    "total_min": 12018.0,
     "is_star": false
   },
   {
@@ -1616,7 +1616,7 @@
     "start": "1995-96",
     "end": "2004-05",
     "total_pts": 2815,
-    "total_min": 9838.0,
+    "total_min": 9831.0,
     "is_star": false
   },
   {
@@ -1634,7 +1634,7 @@
     "start": "1993-94",
     "end": "1998-99",
     "total_pts": 43,
-    "total_min": 128.0,
+    "total_min": 126.0,
     "is_star": false
   },
   {
@@ -1661,7 +1661,7 @@
     "start": "1988-89",
     "end": "1999-00",
     "total_pts": 4431,
-    "total_min": 15348.0,
+    "total_min": 15349.0,
     "is_star": false
   },
   {
@@ -1724,7 +1724,7 @@
     "start": "2004-05",
     "end": "2013-14",
     "total_pts": 3247,
-    "total_min": 11147.0,
+    "total_min": 11144.0,
     "is_star": false
   },
   {
@@ -1787,7 +1787,7 @@
     "start": "1993-94",
     "end": "2007-08",
     "total_pts": 10684,
-    "total_min": 23713.0,
+    "total_min": 23717.0,
     "is_star": false
   },
   {
@@ -1814,7 +1814,7 @@
     "start": "2001-02",
     "end": "2004-05",
     "total_pts": 401,
-    "total_min": 1301.0,
+    "total_min": 1289.0,
     "is_star": false
   },
   {
@@ -1823,7 +1823,7 @@
     "start": "1998-99",
     "end": "2013-14",
     "total_pts": 20042,
-    "total_min": 37638.0,
+    "total_min": 37651.0,
     "is_star": true
   },
   {
@@ -1841,7 +1841,7 @@
     "start": "1992-93",
     "end": "1999-00",
     "total_pts": 1958,
-    "total_min": 6729.0,
+    "total_min": 6731.0,
     "is_star": false
   },
   {
@@ -1877,7 +1877,7 @@
     "start": "1988-89",
     "end": "1997-98",
     "total_pts": 2945,
-    "total_min": 8349.0,
+    "total_min": 8346.0,
     "is_star": false
   },
   {
@@ -1895,7 +1895,7 @@
     "start": "1999-00",
     "end": "2011-12",
     "total_pts": 3009,
-    "total_min": 12183.0,
+    "total_min": 12167.0,
     "is_star": false
   },
   {
@@ -1949,7 +1949,7 @@
     "start": "1995-96",
     "end": "2005-06",
     "total_pts": 1667,
-    "total_min": 4957.0,
+    "total_min": 4947.0,
     "is_star": false
   },
   {
@@ -1967,7 +1967,7 @@
     "start": "1997-98",
     "end": "2009-10",
     "total_pts": 4432,
-    "total_min": 15551.0,
+    "total_min": 15565.0,
     "is_star": false
   },
   {
@@ -1994,7 +1994,7 @@
     "start": "1989-90",
     "end": "2002-03",
     "total_pts": 9656,
-    "total_min": 30601.0,
+    "total_min": 30603.0,
     "is_star": true
   },
   {
@@ -2003,7 +2003,7 @@
     "start": "1994-95",
     "end": "2004-05",
     "total_pts": 510,
-    "total_min": 1637.0,
+    "total_min": 1639.0,
     "is_star": false
   },
   {
@@ -2021,7 +2021,7 @@
     "start": "1997-98",
     "end": "2011-12",
     "total_pts": 4478,
-    "total_min": 13752.0,
+    "total_min": 13751.0,
     "is_star": false
   },
   {
@@ -2030,7 +2030,7 @@
     "start": "1992-93",
     "end": "2004-05",
     "total_pts": 8017,
-    "total_min": 20463.0,
+    "total_min": 20446.0,
     "is_star": false
   },
   {
@@ -2102,7 +2102,7 @@
     "start": "1984-85",
     "end": "1999-00",
     "total_pts": 9176,
-    "total_min": 19783.0,
+    "total_min": 19778.0,
     "is_star": false
   },
   {
@@ -2111,7 +2111,7 @@
     "start": "2002-03",
     "end": "2002-03",
     "total_pts": 17,
-    "total_min": 91.0,
+    "total_min": 89.0,
     "is_star": false
   },
   {
@@ -2120,7 +2120,7 @@
     "start": "1996-97",
     "end": "2007-08",
     "total_pts": 15647,
-    "total_min": 31533.0,
+    "total_min": 31543.0,
     "is_star": true
   },
   {
@@ -2165,7 +2165,7 @@
     "start": "2004-05",
     "end": "2005-06",
     "total_pts": 186,
-    "total_min": 790.0,
+    "total_min": 787.0,
     "is_star": false
   },
   {
@@ -2174,7 +2174,7 @@
     "start": "1997-98",
     "end": "2010-11",
     "total_pts": 6623,
-    "total_min": 19673.0,
+    "total_min": 19664.0,
     "is_star": false
   },
   {
@@ -2183,7 +2183,7 @@
     "start": "1993-94",
     "end": "2005-06",
     "total_pts": 9041,
-    "total_min": 26084.0,
+    "total_min": 26107.0,
     "is_star": true
   },
   {
@@ -2192,7 +2192,7 @@
     "start": "1993-94",
     "end": "2002-03",
     "total_pts": 553,
-    "total_min": 1956.0,
+    "total_min": 1955.0,
     "is_star": false
   },
   {
@@ -2201,7 +2201,7 @@
     "start": "1994-95",
     "end": "1999-00",
     "total_pts": 329,
-    "total_min": 1396.0,
+    "total_min": 1397.0,
     "is_star": false
   },
   {
@@ -2210,7 +2210,7 @@
     "start": "1995-96",
     "end": "2010-11",
     "total_pts": 12227,
-    "total_min": 28053.0,
+    "total_min": 28058.0,
     "is_star": true
   },
   {
@@ -2318,7 +2318,7 @@
     "start": "1987-88",
     "end": "1999-00",
     "total_pts": 12700,
-    "total_min": 26427.0,
+    "total_min": 26431.0,
     "is_star": false
   },
   {
@@ -2444,7 +2444,7 @@
     "start": "2000-01",
     "end": "2002-03",
     "total_pts": 345,
-    "total_min": 1220.0,
+    "total_min": 1218.0,
     "is_star": false
   },
   {
@@ -2498,7 +2498,7 @@
     "start": "1995-96",
     "end": "2002-03",
     "total_pts": 5629,
-    "total_min": 11374.0,
+    "total_min": 11359.0,
     "is_star": false
   },
   {
@@ -2570,7 +2570,7 @@
     "start": "1997-98",
     "end": "2008-09",
     "total_pts": 4475,
-    "total_min": 11481.0,
+    "total_min": 11472.0,
     "is_star": false
   },
   {
@@ -2615,7 +2615,7 @@
     "start": "1988-89",
     "end": "2003-04",
     "total_pts": 8817,
-    "total_min": 26618.0,
+    "total_min": 26617.0,
     "is_star": false
   },
   {
@@ -2624,7 +2624,7 @@
     "start": "2004-05",
     "end": "2007-08",
     "total_pts": 143,
-    "total_min": 406.0,
+    "total_min": 402.0,
     "is_star": false
   },
   {
@@ -2651,7 +2651,7 @@
     "start": "1989-90",
     "end": "1999-00",
     "total_pts": 7320,
-    "total_min": 17790.0,
+    "total_min": 17789.0,
     "is_star": false
   },
   {
@@ -2705,7 +2705,7 @@
     "start": "1999-00",
     "end": "2011-12",
     "total_pts": 13447,
-    "total_min": 28592.0,
+    "total_min": 28597.0,
     "is_star": true
   },
   {
@@ -2831,7 +2831,7 @@
     "start": "1996-97",
     "end": "1999-00",
     "total_pts": 54,
-    "total_min": 155.0,
+    "total_min": 152.0,
     "is_star": false
   },
   {
@@ -2849,7 +2849,7 @@
     "start": "2004-05",
     "end": "2014-15",
     "total_pts": 11084,
-    "total_min": 20365.0,
+    "total_min": 20377.0,
     "is_star": false
   },
   {
@@ -2858,7 +2858,7 @@
     "start": "2003-04",
     "end": "2004-05",
     "total_pts": 163,
-    "total_min": 469.0,
+    "total_min": 466.0,
     "is_star": false
   },
   {
@@ -2957,7 +2957,7 @@
     "start": "1996-97",
     "end": "2011-12",
     "total_pts": 6254,
-    "total_min": 32084.0,
+    "total_min": 32092.0,
     "is_star": true
   },
   {
@@ -2993,7 +2993,7 @@
     "start": "2004-05",
     "end": "2016-17",
     "total_pts": 6952,
-    "total_min": 18185.0,
+    "total_min": 18192.0,
     "is_star": false
   },
   {
@@ -3002,7 +3002,7 @@
     "start": "1985-86",
     "end": "1999-00",
     "total_pts": 9223,
-    "total_min": 21910.0,
+    "total_min": 21914.0,
     "is_star": false
   },
   {
@@ -3416,7 +3416,7 @@
     "start": "1985-86",
     "end": "1999-00",
     "total_pts": 3301,
-    "total_min": 9738.0,
+    "total_min": 9737.0,
     "is_star": false
   },
   {
@@ -3497,7 +3497,7 @@
     "start": "1991-92",
     "end": "2000-01",
     "total_pts": 7026,
-    "total_min": 17615.0,
+    "total_min": 17620.0,
     "is_star": false
   },
   {
@@ -3524,7 +3524,7 @@
     "start": "2004-05",
     "end": "2007-08",
     "total_pts": 144,
-    "total_min": 529.0,
+    "total_min": 523.0,
     "is_star": false
   },
   {
@@ -3551,7 +3551,7 @@
     "start": "1990-91",
     "end": "2003-04",
     "total_pts": 6628,
-    "total_min": 20317.0,
+    "total_min": 20319.0,
     "is_star": false
   },
   {
@@ -3578,7 +3578,7 @@
     "start": "1991-92",
     "end": "1998-99",
     "total_pts": 4536,
-    "total_min": 10004.0,
+    "total_min": 10009.0,
     "is_star": false
   },
   {
@@ -3641,7 +3641,7 @@
     "start": "1989-90",
     "end": "1998-99",
     "total_pts": 7585,
-    "total_min": 18405.0,
+    "total_min": 18409.0,
     "is_star": false
   },
   {
@@ -3686,7 +3686,7 @@
     "start": "1993-94",
     "end": "2007-08",
     "total_pts": 4970,
-    "total_min": 20743.0,
+    "total_min": 20755.0,
     "is_star": false
   },
   {
@@ -4154,7 +4154,7 @@
     "start": "1995-96",
     "end": "2004-05",
     "total_pts": 5654,
-    "total_min": 15604.0,
+    "total_min": 15602.0,
     "is_star": false
   },
   {
@@ -4271,7 +4271,7 @@
     "start": "1997-98",
     "end": "2008-09",
     "total_pts": 7344,
-    "total_min": 16794.0,
+    "total_min": 16798.0,
     "is_star": false
   },
   {
@@ -4307,7 +4307,7 @@
     "start": "1991-92",
     "end": "1999-00",
     "total_pts": 5153,
-    "total_min": 13429.0,
+    "total_min": 13431.0,
     "is_star": false
   },
   {
@@ -4325,7 +4325,7 @@
     "start": "2001-02",
     "end": "2011-12",
     "total_pts": 4189,
-    "total_min": 11510.0,
+    "total_min": 11516.0,
     "is_star": false
   },
   {
@@ -4424,7 +4424,7 @@
     "start": "1998-99",
     "end": "2007-08",
     "total_pts": 7147,
-    "total_min": 15133.0,
+    "total_min": 15139.0,
     "is_star": false
   },
   {
@@ -4442,7 +4442,7 @@
     "start": "2003-04",
     "end": "2016-17",
     "total_pts": 9139,
-    "total_min": 28770.0,
+    "total_min": 28758.0,
     "is_star": false
   },
   {
@@ -4460,7 +4460,7 @@
     "start": "2002-03",
     "end": "2007-08",
     "total_pts": 2252,
-    "total_min": 5628.0,
+    "total_min": 5620.0,
     "is_star": false
   },
   {
@@ -4514,7 +4514,7 @@
     "start": "1987-88",
     "end": "1997-98",
     "total_pts": 3854,
-    "total_min": 10378.0,
+    "total_min": 10377.0,
     "is_star": false
   },
   {
@@ -4523,7 +4523,7 @@
     "start": "1998-99",
     "end": "2011-12",
     "total_pts": 9724,
-    "total_min": 24538.0,
+    "total_min": 24550.0,
     "is_star": true
   },
   {
@@ -4622,7 +4622,7 @@
     "start": "2001-02",
     "end": "2003-04",
     "total_pts": 239,
-    "total_min": 695.0,
+    "total_min": 692.0,
     "is_star": false
   },
   {
@@ -4676,7 +4676,7 @@
     "start": "2003-04",
     "end": "2004-05",
     "total_pts": 220,
-    "total_min": 627.0,
+    "total_min": 622.0,
     "is_star": false
   },
   {
@@ -4757,7 +4757,7 @@
     "start": "1997-98",
     "end": "2002-03",
     "total_pts": 41,
-    "total_min": 163.0,
+    "total_min": 164.0,
     "is_star": false
   },
   {
@@ -4793,7 +4793,7 @@
     "start": "2001-02",
     "end": "2014-15",
     "total_pts": 5538,
-    "total_min": 18679.0,
+    "total_min": 18693.0,
     "is_star": false
   },
   {
@@ -4811,7 +4811,7 @@
     "start": "1995-96",
     "end": "2008-09",
     "total_pts": 8488,
-    "total_min": 23640.0,
+    "total_min": 23650.0,
     "is_star": false
   },
   {
@@ -4820,7 +4820,7 @@
     "start": "1992-93",
     "end": "2001-02",
     "total_pts": 2481,
-    "total_min": 7008.0,
+    "total_min": 7016.0,
     "is_star": false
   },
   {
@@ -4856,7 +4856,7 @@
     "start": "1997-98",
     "end": "2008-09",
     "total_pts": 5342,
-    "total_min": 18176.0,
+    "total_min": 18189.0,
     "is_star": false
   },
   {
@@ -4874,7 +4874,7 @@
     "start": "2000-01",
     "end": "2011-12",
     "total_pts": 2108,
-    "total_min": 6476.0,
+    "total_min": 6471.0,
     "is_star": false
   },
   {
@@ -4883,7 +4883,7 @@
     "start": "2003-04",
     "end": "2011-12",
     "total_pts": 2312,
-    "total_min": 5646.0,
+    "total_min": 5640.0,
     "is_star": false
   },
   {
@@ -4901,7 +4901,7 @@
     "start": "1996-97",
     "end": "1998-99",
     "total_pts": 375,
-    "total_min": 1095.0,
+    "total_min": 1093.0,
     "is_star": false
   },
   {
@@ -4910,7 +4910,7 @@
     "start": "1994-95",
     "end": "2005-06",
     "total_pts": 7933,
-    "total_min": 21420.0,
+    "total_min": 21433.0,
     "is_star": false
   },
   {
@@ -4973,7 +4973,7 @@
     "start": "2001-02",
     "end": "2011-12",
     "total_pts": 1594,
-    "total_min": 6772.0,
+    "total_min": 6756.0,
     "is_star": false
   },
   {
@@ -4982,7 +4982,7 @@
     "start": "1988-89",
     "end": "2002-03",
     "total_pts": 6547,
-    "total_min": 21668.0,
+    "total_min": 21658.0,
     "is_star": false
   },
   {
@@ -4991,7 +4991,7 @@
     "start": "1998-99",
     "end": "2011-12",
     "total_pts": 2876,
-    "total_min": 10910.0,
+    "total_min": 10916.0,
     "is_star": false
   },
   {
@@ -5099,7 +5099,7 @@
     "start": "1994-95",
     "end": "1997-98",
     "total_pts": 760,
-    "total_min": 1715.0,
+    "total_min": 1716.0,
     "is_star": false
   },
   {
@@ -5108,7 +5108,7 @@
     "start": "1996-97",
     "end": "2008-09",
     "total_pts": 5290,
-    "total_min": 24053.0,
+    "total_min": 24050.0,
     "is_star": false
   },
   {
@@ -5180,7 +5180,7 @@
     "start": "1998-99",
     "end": "2004-05",
     "total_pts": 173,
-    "total_min": 520.0,
+    "total_min": 518.0,
     "is_star": false
   },
   {
@@ -5198,7 +5198,7 @@
     "start": "1995-96",
     "end": "2000-01",
     "total_pts": 4945,
-    "total_min": 12069.0,
+    "total_min": 12062.0,
     "is_star": false
   },
   {
@@ -5207,7 +5207,7 @@
     "start": "1992-93",
     "end": "2001-02",
     "total_pts": 5946,
-    "total_min": 16416.0,
+    "total_min": 16419.0,
     "is_star": false
   },
   {
@@ -5234,7 +5234,7 @@
     "start": "1998-99",
     "end": "2003-04",
     "total_pts": 1081,
-    "total_min": 3967.0,
+    "total_min": 3964.0,
     "is_star": false
   },
   {
@@ -5261,7 +5261,7 @@
     "start": "1993-94",
     "end": "2005-06",
     "total_pts": 6663,
-    "total_min": 19806.0,
+    "total_min": 19804.0,
     "is_star": false
   },
   {
@@ -5279,7 +5279,7 @@
     "start": "1997-98",
     "end": "1997-98",
     "total_pts": 128,
-    "total_min": 395.0,
+    "total_min": 389.0,
     "is_star": false
   },
   {
@@ -5297,7 +5297,7 @@
     "start": "1981-82",
     "end": "1997-98",
     "total_pts": 16784,
-    "total_min": 42470.0,
+    "total_min": 42471.0,
     "is_star": true
   },
   {
@@ -5504,7 +5504,7 @@
     "start": "1999-00",
     "end": "2001-02",
     "total_pts": 424,
-    "total_min": 1383.0,
+    "total_min": 1378.0,
     "is_star": false
   },
   {
@@ -5531,7 +5531,7 @@
     "start": "1993-94",
     "end": "2005-06",
     "total_pts": 7826,
-    "total_min": 22012.0,
+    "total_min": 22005.0,
     "is_star": false
   },
   {
@@ -5585,7 +5585,7 @@
     "start": "1999-00",
     "end": "2008-09",
     "total_pts": 1190,
-    "total_min": 4476.0,
+    "total_min": 4465.0,
     "is_star": false
   },
   {
@@ -5774,7 +5774,7 @@
     "start": "1991-92",
     "end": "1998-99",
     "total_pts": 2481,
-    "total_min": 8036.0,
+    "total_min": 8034.0,
     "is_star": false
   },
   {
@@ -5819,7 +5819,7 @@
     "start": "1991-92",
     "end": "1997-98",
     "total_pts": 181,
-    "total_min": 533.0,
+    "total_min": 529.0,
     "is_star": false
   },
   {
@@ -5846,7 +5846,7 @@
     "start": "2001-02",
     "end": "2010-11",
     "total_pts": 3770,
-    "total_min": 9908.0,
+    "total_min": 10637.0,
     "is_star": false
   },
   {
@@ -5855,7 +5855,7 @@
     "start": "2002-03",
     "end": "2014-15",
     "total_pts": 13976,
-    "total_min": 26906.0,
+    "total_min": 26915.0,
     "is_star": true
   },
   {
@@ -5873,7 +5873,7 @@
     "start": "2004-05",
     "end": "2012-13",
     "total_pts": 4115,
-    "total_min": 11581.0,
+    "total_min": 11583.0,
     "is_star": false
   },
   {
@@ -5891,7 +5891,7 @@
     "start": "1994-95",
     "end": "2001-02",
     "total_pts": 2196,
-    "total_min": 5654.0,
+    "total_min": 5657.0,
     "is_star": false
   },
   {
@@ -5918,7 +5918,7 @@
     "start": "2003-04",
     "end": "2021-22",
     "total_pts": 28289,
-    "total_min": 43513.0,
+    "total_min": 43512.0,
     "is_star": true
   },
   {
@@ -5927,7 +5927,7 @@
     "start": "2002-03",
     "end": "2015-16",
     "total_pts": 12430,
-    "total_min": 28333.0,
+    "total_min": 28324.0,
     "is_star": true
   },
   {
@@ -6098,7 +6098,7 @@
     "start": "1997-98",
     "end": "2001-02",
     "total_pts": 1885,
-    "total_min": 6181.0,
+    "total_min": 6182.0,
     "is_star": false
   },
   {
@@ -6233,7 +6233,7 @@
     "start": "1984-85",
     "end": "1999-00",
     "total_pts": 23757,
-    "total_min": 39331.0,
+    "total_min": 39329.0,
     "is_star": true
   },
   {
@@ -6296,7 +6296,7 @@
     "start": "1983-84",
     "end": "1997-98",
     "total_pts": 1826,
-    "total_min": 14094.0,
+    "total_min": 14093.0,
     "is_star": false
   },
   {
@@ -6332,7 +6332,7 @@
     "start": "1985-86",
     "end": "2003-04",
     "total_pts": 12417,
-    "total_min": 40278.0,
+    "total_min": 40273.0,
     "is_star": true
   },
   {
@@ -6341,7 +6341,7 @@
     "start": "1998-99",
     "end": "1999-00",
     "total_pts": 296,
-    "total_min": 1138.0,
+    "total_min": 1134.0,
     "is_star": false
   },
   {
@@ -6350,7 +6350,7 @@
     "start": "1988-89",
     "end": "1998-99",
     "total_pts": 1625,
-    "total_min": 4614.0,
+    "total_min": 4610.0,
     "is_star": false
   },
   {
@@ -6377,7 +6377,7 @@
     "start": "1997-98",
     "end": "2005-06",
     "total_pts": 729,
-    "total_min": 1975.0,
+    "total_min": 1974.0,
     "is_star": false
   },
   {
@@ -6548,7 +6548,7 @@
     "start": "1994-95",
     "end": "2004-05",
     "total_pts": 3947,
-    "total_min": 14083.0,
+    "total_min": 14094.0,
     "is_star": false
   },
   {
@@ -6584,7 +6584,7 @@
     "start": "1997-98",
     "end": "2013-14",
     "total_pts": 15802,
-    "total_min": 33007.0,
+    "total_min": 33038.0,
     "is_star": true
   },
   {
@@ -6629,7 +6629,7 @@
     "start": "1995-96",
     "end": "2003-04",
     "total_pts": 2056,
-    "total_min": 7461.0,
+    "total_min": 7446.0,
     "is_star": false
   },
   {
@@ -6683,7 +6683,7 @@
     "start": "2001-02",
     "end": "2016-17",
     "total_pts": 3755,
-    "total_min": 12273.0,
+    "total_min": 12262.0,
     "is_star": false
   },
   {
@@ -6692,7 +6692,7 @@
     "start": "1997-98",
     "end": "1999-00",
     "total_pts": 813,
-    "total_min": 2157.0,
+    "total_min": 2155.0,
     "is_star": false
   },
   {
@@ -6710,7 +6710,7 @@
     "start": "2003-04",
     "end": "2015-16",
     "total_pts": 17189,
-    "total_min": 31936.0,
+    "total_min": 31939.0,
     "is_star": true
   },
   {
@@ -6728,7 +6728,7 @@
     "start": "1995-96",
     "end": "2000-01",
     "total_pts": 1988,
-    "total_min": 4497.0,
+    "total_min": 4496.0,
     "is_star": false
   },
   {
@@ -6737,7 +6737,7 @@
     "start": "1994-95",
     "end": "2002-03",
     "total_pts": 3710,
-    "total_min": 13620.0,
+    "total_min": 13616.0,
     "is_star": false
   },
   {
@@ -6782,7 +6782,7 @@
     "start": "1997-98",
     "end": "2003-04",
     "total_pts": 1654,
-    "total_min": 3984.0,
+    "total_min": 3987.0,
     "is_star": false
   },
   {
@@ -6809,7 +6809,7 @@
     "start": "1987-88",
     "end": "2002-03",
     "total_pts": 3473,
-    "total_min": 16322.0,
+    "total_min": 16321.0,
     "is_star": false
   },
   {
@@ -6818,7 +6818,7 @@
     "start": "2004-05",
     "end": "2012-13",
     "total_pts": 3946,
-    "total_min": 15527.0,
+    "total_min": 15521.0,
     "is_star": false
   },
   {
@@ -6845,7 +6845,7 @@
     "start": "1997-98",
     "end": "2000-01",
     "total_pts": 72,
-    "total_min": 442.0,
+    "total_min": 436.0,
     "is_star": false
   },
   {
@@ -6854,7 +6854,7 @@
     "start": "1991-92",
     "end": "2001-02",
     "total_pts": 7232,
-    "total_min": 13759.0,
+    "total_min": 13764.0,
     "is_star": true
   },
   {
@@ -6872,7 +6872,7 @@
     "start": "1999-00",
     "end": "2000-01",
     "total_pts": 224,
-    "total_min": 1005.0,
+    "total_min": 1004.0,
     "is_star": false
   },
   {
@@ -6890,7 +6890,7 @@
     "start": "2002-03",
     "end": "2003-04",
     "total_pts": 281,
-    "total_min": 863.0,
+    "total_min": 865.0,
     "is_star": false
   },
   {
@@ -6926,7 +6926,7 @@
     "start": "2003-04",
     "end": "2015-16",
     "total_pts": 8208,
-    "total_min": 19642.0,
+    "total_min": 19652.0,
     "is_star": true
   },
   {
@@ -6935,7 +6935,7 @@
     "start": "1993-94",
     "end": "1998-99",
     "total_pts": 693,
-    "total_min": 2058.0,
+    "total_min": 2057.0,
     "is_star": false
   },
   {
@@ -6989,7 +6989,7 @@
     "start": "2000-01",
     "end": "2008-09",
     "total_pts": 3262,
-    "total_min": 8757.0,
+    "total_min": 8754.0,
     "is_star": false
   },
   {
@@ -6998,7 +6998,7 @@
     "start": "1993-94",
     "end": "2002-03",
     "total_pts": 6357,
-    "total_min": 17281.0,
+    "total_min": 17287.0,
     "is_star": false
   },
   {
@@ -7007,7 +7007,7 @@
     "start": "1988-89",
     "end": "1998-99",
     "total_pts": 8184,
-    "total_min": 18747.0,
+    "total_min": 18748.0,
     "is_star": false
   },
   {
@@ -7016,7 +7016,7 @@
     "start": "1985-86",
     "end": "2000-01",
     "total_pts": 17911,
-    "total_min": 32172.0,
+    "total_min": 32171.0,
     "is_star": true
   },
   {
@@ -7052,7 +7052,7 @@
     "start": "2000-01",
     "end": "2000-01",
     "total_pts": 440,
-    "total_min": 1147.0,
+    "total_min": 1145.0,
     "is_star": false
   },
   {
@@ -7079,7 +7079,7 @@
     "start": "1996-97",
     "end": "1997-98",
     "total_pts": 350,
-    "total_min": 1094.0,
+    "total_min": 1097.0,
     "is_star": false
   },
   {
@@ -7142,7 +7142,7 @@
     "start": "1993-94",
     "end": "2007-08",
     "total_pts": 17182,
-    "total_min": 30852.0,
+    "total_min": 30854.0,
     "is_star": true
   },
   {
@@ -7160,7 +7160,7 @@
     "start": "1993-94",
     "end": "2003-04",
     "total_pts": 3738,
-    "total_min": 10049.0,
+    "total_min": 10046.0,
     "is_star": false
   },
   {
@@ -7169,7 +7169,7 @@
     "start": "2002-03",
     "end": "2012-13",
     "total_pts": 5150,
-    "total_min": 12476.0,
+    "total_min": 12479.0,
     "is_star": false
   },
   {
@@ -7232,7 +7232,7 @@
     "start": "1992-93",
     "end": "2004-05",
     "total_pts": 11121,
-    "total_min": 25754.0,
+    "total_min": 25751.0,
     "is_star": true
   },
   {
@@ -7331,7 +7331,7 @@
     "start": "1986-87",
     "end": "1999-00",
     "total_pts": 13858,
-    "total_min": 28941.0,
+    "total_min": 28939.0,
     "is_star": false
   },
   {
@@ -7367,7 +7367,7 @@
     "start": "1999-00",
     "end": "2009-10",
     "total_pts": 6863,
-    "total_min": 17302.0,
+    "total_min": 17307.0,
     "is_star": false
   },
   {
@@ -7376,7 +7376,7 @@
     "start": "1989-90",
     "end": "2001-02",
     "total_pts": 4125,
-    "total_min": 11959.0,
+    "total_min": 11965.0,
     "is_star": false
   },
   {
@@ -7403,7 +7403,7 @@
     "start": "1992-93",
     "end": "2004-05",
     "total_pts": 10483,
-    "total_min": 27737.0,
+    "total_min": 27741.0,
     "is_star": false
   },
   {
@@ -7637,7 +7637,7 @@
     "start": "1989-90",
     "end": "2006-07",
     "total_pts": 19591,
-    "total_min": 42560.0,
+    "total_min": 42575.0,
     "is_star": true
   },
   {
@@ -7925,7 +7925,7 @@
     "start": "1995-96",
     "end": "1998-99",
     "total_pts": 241,
-    "total_min": 951.0,
+    "total_min": 950.0,
     "is_star": false
   },
   {
@@ -7934,7 +7934,7 @@
     "start": "1998-99",
     "end": "2002-03",
     "total_pts": 835,
-    "total_min": 2191.0,
+    "total_min": 2190.0,
     "is_star": false
   },
   {
@@ -7979,7 +7979,7 @@
     "start": "1999-00",
     "end": "2012-13",
     "total_pts": 13198,
-    "total_min": 23361.0,
+    "total_min": 23372.0,
     "is_star": false
   },
   {
@@ -7997,7 +7997,7 @@
     "start": "1993-94",
     "end": "2003-04",
     "total_pts": 2287,
-    "total_min": 9922.0,
+    "total_min": 9916.0,
     "is_star": false
   },
   {
@@ -8015,7 +8015,7 @@
     "start": "1995-96",
     "end": "2006-07",
     "total_pts": 9147,
-    "total_min": 18745.0,
+    "total_min": 18755.0,
     "is_star": false
   },
   {
@@ -8069,7 +8069,7 @@
     "start": "1995-96",
     "end": "2004-05",
     "total_pts": 1677,
-    "total_min": 4844.0,
+    "total_min": 4830.0,
     "is_star": false
   },
   {
@@ -8087,7 +8087,7 @@
     "start": "1998-99",
     "end": "1998-99",
     "total_pts": 171,
-    "total_min": 624.0,
+    "total_min": 621.0,
     "is_star": false
   },
   {
@@ -8132,7 +8132,7 @@
     "start": "2000-01",
     "end": "2002-03",
     "total_pts": 1690,
-    "total_min": 4067.0,
+    "total_min": 4056.0,
     "is_star": false
   },
   {
@@ -8303,7 +8303,7 @@
     "start": "2003-04",
     "end": "2004-05",
     "total_pts": 258,
-    "total_min": 1117.0,
+    "total_min": 1113.0,
     "is_star": false
   },
   {
@@ -8348,7 +8348,7 @@
     "start": "1998-99",
     "end": "2008-09",
     "total_pts": 11964,
-    "total_min": 27620.0,
+    "total_min": 27634.0,
     "is_star": false
   },
   {
@@ -8411,7 +8411,7 @@
     "start": "2004-05",
     "end": "2010-11",
     "total_pts": 414,
-    "total_min": 1566.0,
+    "total_min": 1565.0,
     "is_star": false
   },
   {
@@ -8492,7 +8492,7 @@
     "start": "2003-04",
     "end": "2016-17",
     "total_pts": 3353,
-    "total_min": 9802.0,
+    "total_min": 9795.0,
     "is_star": false
   },
   {
@@ -8519,7 +8519,7 @@
     "start": "2002-03",
     "end": "2006-07",
     "total_pts": 964,
-    "total_min": 2202.0,
+    "total_min": 2204.0,
     "is_star": false
   },
   {
@@ -8564,7 +8564,7 @@
     "start": "1983-84",
     "end": "1999-00",
     "total_pts": 19004,
-    "total_min": 34780.0,
+    "total_min": 34787.0,
     "is_star": true
   },
   {
@@ -8591,7 +8591,7 @@
     "start": "2000-01",
     "end": "2002-03",
     "total_pts": 251,
-    "total_min": 970.0,
+    "total_min": 971.0,
     "is_star": false
   },
   {
@@ -8645,7 +8645,7 @@
     "start": "2004-05",
     "end": "2017-18",
     "total_pts": 3604,
-    "total_min": 10991.0,
+    "total_min": 10987.0,
     "is_star": false
   },
   {
@@ -8699,7 +8699,7 @@
     "start": "1998-99",
     "end": "2008-09",
     "total_pts": 4326,
-    "total_min": 13461.0,
+    "total_min": 13458.0,
     "is_star": false
   },
   {
@@ -8708,7 +8708,7 @@
     "start": "1995-96",
     "end": "2007-08",
     "total_pts": 11763,
-    "total_min": 29107.0,
+    "total_min": 29120.0,
     "is_star": false
   },
   {
@@ -8717,7 +8717,7 @@
     "start": "2001-02",
     "end": "2004-05",
     "total_pts": 108,
-    "total_min": 349.0,
+    "total_min": 346.0,
     "is_star": false
   },
   {
@@ -8735,7 +8735,7 @@
     "start": "2002-03",
     "end": "2007-08",
     "total_pts": 1745,
-    "total_min": 4616.0,
+    "total_min": 4607.0,
     "is_star": false
   },
   {
@@ -8744,7 +8744,7 @@
     "start": "2002-03",
     "end": "2011-12",
     "total_pts": 2465,
-    "total_min": 7792.0,
+    "total_min": 7779.0,
     "is_star": false
   },
   {
@@ -8771,7 +8771,7 @@
     "start": "2000-01",
     "end": "2003-04",
     "total_pts": 393,
-    "total_min": 1251.0,
+    "total_min": 1247.0,
     "is_star": false
   },
   {
@@ -8780,7 +8780,7 @@
     "start": "1988-89",
     "end": "2001-02",
     "total_pts": 10925,
-    "total_min": 30207.0,
+    "total_min": 30211.0,
     "is_star": true
   },
   {
@@ -8843,7 +8843,7 @@
     "start": "1989-90",
     "end": "2003-04",
     "total_pts": 8901,
-    "total_min": 19479.0,
+    "total_min": 19493.0,
     "is_star": true
   },
   {
@@ -8933,7 +8933,7 @@
     "start": "2000-01",
     "end": "2004-05",
     "total_pts": 417,
-    "total_min": 1417.0,
+    "total_min": 1418.0,
     "is_star": false
   },
   {
@@ -8987,7 +8987,7 @@
     "start": "1990-91",
     "end": "2002-03",
     "total_pts": 6439,
-    "total_min": 18132.0,
+    "total_min": 18131.0,
     "is_star": false
   },
   {
@@ -9032,7 +9032,7 @@
     "start": "1988-89",
     "end": "2002-03",
     "total_pts": 12367,
-    "total_min": 24207.0,
+    "total_min": 24202.0,
     "is_star": true
   },
   {
@@ -9167,7 +9167,7 @@
     "start": "2000-01",
     "end": "2008-09",
     "total_pts": 4507,
-    "total_min": 11726.0,
+    "total_min": 11728.0,
     "is_star": false
   },
   {
@@ -9194,7 +9194,7 @@
     "start": "2003-04",
     "end": "2010-11",
     "total_pts": 3415,
-    "total_min": 9228.0,
+    "total_min": 9217.0,
     "is_star": false
   },
   {
@@ -9212,7 +9212,7 @@
     "start": "2003-04",
     "end": "2012-13",
     "total_pts": 2813,
-    "total_min": 8638.0,
+    "total_min": 8637.0,
     "is_star": false
   },
   {
@@ -9275,7 +9275,7 @@
     "start": "1994-95",
     "end": "2007-08",
     "total_pts": 7712,
-    "total_min": 19918.0,
+    "total_min": 19919.0,
     "is_star": false
   },
   {
@@ -9365,7 +9365,7 @@
     "start": "1994-95",
     "end": "2007-08",
     "total_pts": 3525,
-    "total_min": 9165.0,
+    "total_min": 9164.0,
     "is_star": false
   },
   {
@@ -9419,7 +9419,7 @@
     "start": "1996-97",
     "end": "2004-05",
     "total_pts": 1139,
-    "total_min": 5173.0,
+    "total_min": 5144.0,
     "is_star": false
   },
   {
@@ -9725,7 +9725,7 @@
     "start": "1991-92",
     "end": "2000-01",
     "total_pts": 3455,
-    "total_min": 9314.0,
+    "total_min": 9313.0,
     "is_star": false
   },
   {
@@ -9770,7 +9770,7 @@
     "start": "2004-05",
     "end": "2007-08",
     "total_pts": 949,
-    "total_min": 2687.0,
+    "total_min": 2686.0,
     "is_star": false
   },
   {
@@ -9806,7 +9806,7 @@
     "start": "2005-06",
     "end": "2016-17",
     "total_pts": 11232,
-    "total_min": 24293.0,
+    "total_min": 24292.0,
     "is_star": true
   },
   {
@@ -9851,7 +9851,7 @@
     "start": "1989-90",
     "end": "2002-03",
     "total_pts": 20790,
-    "total_min": 34273.0,
+    "total_min": 34270.0,
     "is_star": true
   },
   {
@@ -9896,7 +9896,7 @@
     "start": "2000-01",
     "end": "2000-01",
     "total_pts": 122,
-    "total_min": 411.0,
+    "total_min": 410.0,
     "is_star": false
   },
   {
@@ -9905,7 +9905,7 @@
     "start": "1995-96",
     "end": "1998-99",
     "total_pts": 341,
-    "total_min": 1155.0,
+    "total_min": 1152.0,
     "is_star": false
   },
   {
@@ -9923,7 +9923,7 @@
     "start": "1993-94",
     "end": "2006-07",
     "total_pts": 11842,
-    "total_min": 30275.0,
+    "total_min": 30278.0,
     "is_star": false
   },
   {
@@ -9932,7 +9932,7 @@
     "start": "2003-04",
     "end": "2017-18",
     "total_pts": 14034,
-    "total_min": 29141.0,
+    "total_min": 29140.0,
     "is_star": true
   },
   {
@@ -9941,7 +9941,7 @@
     "start": "1986-87",
     "end": "2000-01",
     "total_pts": 4166,
-    "total_min": 13244.0,
+    "total_min": 13239.0,
     "is_star": false
   },
   {
@@ -10067,7 +10067,7 @@
     "start": "1997-98",
     "end": "1998-99",
     "total_pts": 265,
-    "total_min": 740.0,
+    "total_min": 738.0,
     "is_star": false
   },
   {
@@ -10085,7 +10085,7 @@
     "start": "1999-00",
     "end": "1999-00",
     "total_pts": 6,
-    "total_min": 37.0,
+    "total_min": 36.0,
     "is_star": false
   },
   {
@@ -10130,7 +10130,7 @@
     "start": "2001-02",
     "end": "2012-13",
     "total_pts": 1185,
-    "total_min": 8403.0,
+    "total_min": 8399.0,
     "is_star": false
   },
   {
@@ -10139,7 +10139,7 @@
     "start": "2000-01",
     "end": "2012-13",
     "total_pts": 5930,
-    "total_min": 18395.0,
+    "total_min": 18389.0,
     "is_star": false
   },
   {
@@ -10157,7 +10157,7 @@
     "start": "1996-97",
     "end": "2001-02",
     "total_pts": 1737,
-    "total_min": 6966.0,
+    "total_min": 6972.0,
     "is_star": false
   },
   {
@@ -10175,7 +10175,7 @@
     "start": "2001-02",
     "end": "2002-03",
     "total_pts": 64,
-    "total_min": 232.0,
+    "total_min": 233.0,
     "is_star": false
   },
   {
@@ -10211,7 +10211,7 @@
     "start": "1999-00",
     "end": "1999-00",
     "total_pts": 190,
-    "total_min": 508.0,
+    "total_min": 507.0,
     "is_star": false
   },
   {
@@ -10220,7 +10220,7 @@
     "start": "1990-91",
     "end": "2001-02",
     "total_pts": 6758,
-    "total_min": 16844.0,
+    "total_min": 16853.0,
     "is_star": false
   },
   {
@@ -10274,7 +10274,7 @@
     "start": "1986-87",
     "end": "2001-02",
     "total_pts": 12670,
-    "total_min": 23551.0,
+    "total_min": 23554.0,
     "is_star": false
   },
   {
@@ -10454,7 +10454,7 @@
     "start": "1986-87",
     "end": "1999-00",
     "total_pts": 6683,
-    "total_min": 28842.0,
+    "total_min": 28846.0,
     "is_star": true
   },
   {
@@ -10472,7 +10472,7 @@
     "start": "1990-91",
     "end": "1999-00",
     "total_pts": 8094,
-    "total_min": 17983.0,
+    "total_min": 17982.0,
     "is_star": false
   },
   {
@@ -10517,7 +10517,7 @@
     "start": "2000-01",
     "end": "2007-08",
     "total_pts": 2121,
-    "total_min": 5930.0,
+    "total_min": 5909.0,
     "is_star": false
   },
   {
@@ -10535,7 +10535,7 @@
     "start": "1997-98",
     "end": "2007-08",
     "total_pts": 7357,
-    "total_min": 17969.0,
+    "total_min": 17970.0,
     "is_star": false
   },
   {
@@ -10544,7 +10544,7 @@
     "start": "1996-97",
     "end": "2013-14",
     "total_pts": 10713,
-    "total_min": 32713.0,
+    "total_min": 32712.0,
     "is_star": false
   },
   {
@@ -10553,7 +10553,7 @@
     "start": "1997-98",
     "end": "1997-98",
     "total_pts": 14,
-    "total_min": 34.0,
+    "total_min": 33.0,
     "is_star": false
   },
   {
@@ -10589,7 +10589,7 @@
     "start": "1991-92",
     "end": "2000-01",
     "total_pts": 3088,
-    "total_min": 8549.0,
+    "total_min": 8558.0,
     "is_star": false
   },
   {
@@ -10679,7 +10679,7 @@
     "start": "1990-91",
     "end": "2004-05",
     "total_pts": 12884,
-    "total_min": 25902.0,
+    "total_min": 25906.0,
     "is_star": true
   },
   {
@@ -10688,7 +10688,7 @@
     "start": "1999-00",
     "end": "2003-04",
     "total_pts": 253,
-    "total_min": 687.0,
+    "total_min": 681.0,
     "is_star": false
   },
   {
@@ -10724,7 +10724,7 @@
     "start": "1987-88",
     "end": "2001-02",
     "total_pts": 10266,
-    "total_min": 27226.0,
+    "total_min": 27225.0,
     "is_star": false
   },
   {
@@ -10814,7 +10814,7 @@
     "start": "2003-04",
     "end": "2003-04",
     "total_pts": 13,
-    "total_min": 32.0,
+    "total_min": 31.0,
     "is_star": false
   },
   {
@@ -10823,7 +10823,7 @@
     "start": "2000-01",
     "end": "2009-10",
     "total_pts": 7767,
-    "total_min": 19639.0,
+    "total_min": 19635.0,
     "is_star": false
   },
   {
@@ -10832,7 +10832,7 @@
     "start": "2003-04",
     "end": "2003-04",
     "total_pts": 32,
-    "total_min": 89.0,
+    "total_min": 86.0,
     "is_star": false
   },
   {
@@ -10850,7 +10850,7 @@
     "start": "1999-00",
     "end": "2009-10",
     "total_pts": 3536,
-    "total_min": 11690.0,
+    "total_min": 11683.0,
     "is_star": false
   },
   {
@@ -10868,7 +10868,7 @@
     "start": "2002-03",
     "end": "2009-10",
     "total_pts": 3352,
-    "total_min": 9020.0,
+    "total_min": 9007.0,
     "is_star": false
   },
   {
@@ -10913,7 +10913,7 @@
     "start": "1999-00",
     "end": "1999-00",
     "total_pts": 49,
-    "total_min": 124.0,
+    "total_min": 125.0,
     "is_star": false
   },
   {
@@ -10931,7 +10931,7 @@
     "start": "2004-05",
     "end": "2018-19",
     "total_pts": 10597,
-    "total_min": 23961.0,
+    "total_min": 23967.0,
     "is_star": true
   },
   {
@@ -11282,7 +11282,7 @@
     "start": "1994-95",
     "end": "2001-02",
     "total_pts": 1388,
-    "total_min": 5199.0,
+    "total_min": 5204.0,
     "is_star": false
   },
   {
@@ -11309,7 +11309,7 @@
     "start": "1991-92",
     "end": "2008-09",
     "total_pts": 11729,
-    "total_min": 36795.0,
+    "total_min": 36808.0,
     "is_star": true
   },
   {
@@ -11354,7 +11354,7 @@
     "start": "1999-00",
     "end": "2004-05",
     "total_pts": 2407,
-    "total_min": 6134.0,
+    "total_min": 6132.0,
     "is_star": false
   },
   {
@@ -11390,7 +11390,7 @@
     "start": "1998-99",
     "end": "2018-19",
     "total_pts": 31560,
-    "total_min": 51367.0,
+    "total_min": 51387.0,
     "is_star": true
   },
   {
@@ -11471,7 +11471,7 @@
     "start": "1982-83",
     "end": "1998-99",
     "total_pts": 26668,
-    "total_min": 38115.0,
+    "total_min": 38113.0,
     "is_star": true
   },
   {
@@ -11669,7 +11669,7 @@
     "start": "1995-96",
     "end": "2002-03",
     "total_pts": 1454,
-    "total_min": 5373.0,
+    "total_min": 5369.0,
     "is_star": false
   },
   {
@@ -11732,7 +11732,7 @@
     "start": "1989-90",
     "end": "1997-98",
     "total_pts": 3161,
-    "total_min": 8445.0,
+    "total_min": 8446.0,
     "is_star": false
   },
   {
@@ -11750,7 +11750,7 @@
     "start": "1996-97",
     "end": "1997-98",
     "total_pts": 61,
-    "total_min": 277.0,
+    "total_min": 276.0,
     "is_star": false
   },
   {
@@ -11777,7 +11777,7 @@
     "start": "2000-01",
     "end": "2004-05",
     "total_pts": 1150,
-    "total_min": 3325.0,
+    "total_min": 3327.0,
     "is_star": false
   },
   {
@@ -11858,7 +11858,7 @@
     "start": "2004-05",
     "end": "2005-06",
     "total_pts": 165,
-    "total_min": 560.0,
+    "total_min": 561.0,
     "is_star": false
   },
   {
@@ -11867,7 +11867,7 @@
     "start": "1997-98",
     "end": "1997-98",
     "total_pts": 44,
-    "total_min": 91.0,
+    "total_min": 92.0,
     "is_star": false
   },
   {
@@ -11912,7 +11912,7 @@
     "start": "1994-95",
     "end": "1997-98",
     "total_pts": 423,
-    "total_min": 1143.0,
+    "total_min": 1142.0,
     "is_star": false
   },
   {
@@ -11921,7 +11921,7 @@
     "start": "1994-95",
     "end": "2008-09",
     "total_pts": 10716,
-    "total_min": 25030.0,
+    "total_min": 25039.0,
     "is_star": false
   },
   {
@@ -11930,7 +11930,7 @@
     "start": "2004-05",
     "end": "2014-15",
     "total_pts": 4597,
-    "total_min": 12281.0,
+    "total_min": 12282.0,
     "is_star": false
   },
   {
@@ -11984,7 +11984,7 @@
     "start": "1992-93",
     "end": "2006-07",
     "total_pts": 9301,
-    "total_min": 26074.0,
+    "total_min": 26080.0,
     "is_star": false
   },
   {
@@ -12038,7 +12038,7 @@
     "start": "1992-93",
     "end": "2003-04",
     "total_pts": 2253,
-    "total_min": 7285.0,
+    "total_min": 7278.0,
     "is_star": false
   },
   {
@@ -12074,7 +12074,7 @@
     "start": "1989-90",
     "end": "2000-01",
     "total_pts": 6477,
-    "total_min": 16654.0,
+    "total_min": 16656.0,
     "is_star": false
   },
   {
@@ -12092,7 +12092,7 @@
     "start": "2000-01",
     "end": "2000-01",
     "total_pts": 103,
-    "total_min": 598.0,
+    "total_min": 599.0,
     "is_star": false
   },
   {
@@ -12128,7 +12128,7 @@
     "start": "1997-98",
     "end": "1999-00",
     "total_pts": 134,
-    "total_min": 598.0,
+    "total_min": 599.0,
     "is_star": false
   },
   {
@@ -12146,7 +12146,7 @@
     "start": "2002-03",
     "end": "2015-16",
     "total_pts": 8653,
-    "total_min": 20127.0,
+    "total_min": 20134.0,
     "is_star": false
   },
   {
@@ -12191,7 +12191,7 @@
     "start": "1990-91",
     "end": "2000-01",
     "total_pts": 2648,
-    "total_min": 9422.0,
+    "total_min": 9425.0,
     "is_star": false
   },
   {
@@ -12209,7 +12209,7 @@
     "start": "1988-89",
     "end": "1998-99",
     "total_pts": 3704,
-    "total_min": 8733.0,
+    "total_min": 8728.0,
     "is_star": false
   },
   {
@@ -12326,7 +12326,7 @@
     "start": "1990-91",
     "end": "1998-99",
     "total_pts": 587,
-    "total_min": 1949.0,
+    "total_min": 1948.0,
     "is_star": false
   },
   {
@@ -12371,7 +12371,7 @@
     "start": "2004-05",
     "end": "2021-22",
     "total_pts": 19485,
-    "total_min": 39458.0,
+    "total_min": 39465.0,
     "is_star": true
   },
   {
@@ -12416,7 +12416,7 @@
     "start": "2003-04",
     "end": "2018-19",
     "total_pts": 23165,
-    "total_min": 35777.0,
+    "total_min": 35787.0,
     "is_star": true
   },
   {
@@ -12515,7 +12515,7 @@
     "start": "1998-99",
     "end": "2011-12",
     "total_pts": 5791,
-    "total_min": 12965.0,
+    "total_min": 12961.0,
     "is_star": false
   },
   {
@@ -12587,7 +12587,7 @@
     "start": "2001-02",
     "end": "2013-14",
     "total_pts": 5593,
-    "total_min": 19493.0,
+    "total_min": 19501.0,
     "is_star": false
   },
   {
@@ -12668,7 +12668,7 @@
     "start": "1997-98",
     "end": "1998-99",
     "total_pts": 373,
-    "total_min": 809.0,
+    "total_min": 810.0,
     "is_star": false
   },
   {
@@ -12794,7 +12794,7 @@
     "start": "1997-98",
     "end": "1997-98",
     "total_pts": 3,
-    "total_min": 17.0,
+    "total_min": 18.0,
     "is_star": false
   },
   {
@@ -12812,7 +12812,7 @@
     "start": "2000-01",
     "end": "2008-09",
     "total_pts": 571,
-    "total_min": 2028.0,
+    "total_min": 2018.0,
     "is_star": false
   },
   {
@@ -12821,7 +12821,7 @@
     "start": "2001-02",
     "end": "2006-07",
     "total_pts": 2171,
-    "total_min": 6729.0,
+    "total_min": 6722.0,
     "is_star": false
   },
   {
@@ -12830,7 +12830,7 @@
     "start": "2000-01",
     "end": "2010-11",
     "total_pts": 5356,
-    "total_min": 12405.0,
+    "total_min": 12386.0,
     "is_star": false
   },
   {
@@ -12857,7 +12857,7 @@
     "start": "1981-82",
     "end": "1998-99",
     "total_pts": 19202,
-    "total_min": 32603.0,
+    "total_min": 32604.0,
     "is_star": true
   },
   {
@@ -12866,7 +12866,7 @@
     "start": "1994-95",
     "end": "2007-08",
     "total_pts": 14155,
-    "total_min": 32782.0,
+    "total_min": 32767.0,
     "is_star": true
   },
   {
@@ -12929,7 +12929,7 @@
     "start": "1999-00",
     "end": "2003-04",
     "total_pts": 1938,
-    "total_min": 5344.0,
+    "total_min": 5346.0,
     "is_star": false
   },
   {
@@ -12947,7 +12947,7 @@
     "start": "2001-02",
     "end": "2012-13",
     "total_pts": 6820,
-    "total_min": 13106.0,
+    "total_min": 13124.0,
     "is_star": false
   },
   {
@@ -12983,7 +12983,7 @@
     "start": "2000-01",
     "end": "2011-12",
     "total_pts": 3052,
-    "total_min": 11212.0,
+    "total_min": 11204.0,
     "is_star": false
   },
   {
@@ -13019,7 +13019,7 @@
     "start": "2002-03",
     "end": "2002-03",
     "total_pts": 52,
-    "total_min": 144.0,
+    "total_min": 143.0,
     "is_star": false
   },
   {
@@ -13046,7 +13046,7 @@
     "start": "1990-91",
     "end": "2004-05",
     "total_pts": 10805,
-    "total_min": 25818.0,
+    "total_min": 25784.0,
     "is_star": false
   },
   {
@@ -13064,7 +13064,7 @@
     "start": "1994-95",
     "end": "2001-02",
     "total_pts": 1732,
-    "total_min": 5116.0,
+    "total_min": 5120.0,
     "is_star": false
   },
   {
@@ -13145,7 +13145,7 @@
     "start": "1991-92",
     "end": "2001-02",
     "total_pts": 3449,
-    "total_min": 9503.0,
+    "total_min": 9509.0,
     "is_star": false
   },
   {
@@ -13208,7 +13208,7 @@
     "start": "1999-00",
     "end": "2015-16",
     "total_pts": 16827,
-    "total_min": 34906.0,
+    "total_min": 34912.0,
     "is_star": true
   },
   {
@@ -13226,7 +13226,7 @@
     "start": "1996-97",
     "end": "2002-03",
     "total_pts": 1100,
-    "total_min": 3935.0,
+    "total_min": 3936.0,
     "is_star": false
   },
   {
@@ -13262,7 +13262,7 @@
     "start": "2004-05",
     "end": "2017-18",
     "total_pts": 7370,
-    "total_min": 19053.0,
+    "total_min": 19055.0,
     "is_star": false
   },
   {
@@ -13451,7 +13451,7 @@
     "start": "1994-95",
     "end": "2001-02",
     "total_pts": 2071,
-    "total_min": 8477.0,
+    "total_min": 8474.0,
     "is_star": false
   },
   {
@@ -13469,7 +13469,7 @@
     "start": "1991-92",
     "end": "1999-00",
     "total_pts": 5118,
-    "total_min": 11883.0,
+    "total_min": 11885.0,
     "is_star": false
   },
   {
@@ -13496,7 +13496,7 @@
     "start": "1993-94",
     "end": "1998-99",
     "total_pts": 574,
-    "total_min": 1844.0,
+    "total_min": 1839.0,
     "is_star": false
   },
   {
@@ -13505,7 +13505,7 @@
     "start": "1995-96",
     "end": "2007-08",
     "total_pts": 5791,
-    "total_min": 23123.0,
+    "total_min": 23134.0,
     "is_star": false
   },
   {
@@ -13514,7 +13514,7 @@
     "start": "1997-98",
     "end": "1998-99",
     "total_pts": 716,
-    "total_min": 2300.0,
+    "total_min": 2297.0,
     "is_star": false
   },
   {
@@ -13532,7 +13532,7 @@
     "start": "1995-96",
     "end": "2006-07",
     "total_pts": 5642,
-    "total_min": 15729.0,
+    "total_min": 15728.0,
     "is_star": false
   },
   {
@@ -13541,7 +13541,7 @@
     "start": "2000-01",
     "end": "2001-02",
     "total_pts": 77,
-    "total_min": 264.0,
+    "total_min": 263.0,
     "is_star": false
   },
   {
@@ -13550,7 +13550,7 @@
     "start": "1996-97",
     "end": "2011-12",
     "total_pts": 7309,
-    "total_min": 23999.0,
+    "total_min": 24003.0,
     "is_star": false
   },
   {
@@ -13568,7 +13568,7 @@
     "start": "1996-97",
     "end": "2004-05",
     "total_pts": 3780,
-    "total_min": 10189.0,
+    "total_min": 10190.0,
     "is_star": false
   },
   {
@@ -13577,7 +13577,7 @@
     "start": "2004-05",
     "end": "2004-05",
     "total_pts": 13,
-    "total_min": 72.0,
+    "total_min": 71.0,
     "is_star": false
   },
   {
@@ -13676,7 +13676,7 @@
     "start": "1993-94",
     "end": "2005-06",
     "total_pts": 3473,
-    "total_min": 16992.0,
+    "total_min": 16996.0,
     "is_star": false
   },
   {
@@ -13712,7 +13712,7 @@
     "start": "2001-02",
     "end": "2010-11",
     "total_pts": 2341,
-    "total_min": 7086.0,
+    "total_min": 7089.0,
     "is_star": false
   },
   {
@@ -13721,7 +13721,7 @@
     "start": "1997-98",
     "end": "2000-01",
     "total_pts": 37,
-    "total_min": 152.0,
+    "total_min": 149.0,
     "is_star": false
   },
   {
@@ -13757,7 +13757,7 @@
     "start": "1999-00",
     "end": "2002-03",
     "total_pts": 421,
-    "total_min": 2138.0,
+    "total_min": 2143.0,
     "is_star": false
   },
   {
@@ -13847,7 +13847,7 @@
     "start": "1998-99",
     "end": "2001-02",
     "total_pts": 1448,
-    "total_min": 4145.0,
+    "total_min": 4141.0,
     "is_star": false
   },
   {
@@ -13856,7 +13856,7 @@
     "start": "1990-91",
     "end": "2001-02",
     "total_pts": 3354,
-    "total_min": 12300.0,
+    "total_min": 12297.0,
     "is_star": false
   },
   {
@@ -13910,7 +13910,7 @@
     "start": "2002-03",
     "end": "2009-10",
     "total_pts": 4817,
-    "total_min": 11073.0,
+    "total_min": 11077.0,
     "is_star": false
   },
   {
@@ -13964,7 +13964,7 @@
     "start": "2003-04",
     "end": "2011-12",
     "total_pts": 1726,
-    "total_min": 7210.0,
+    "total_min": 7209.0,
     "is_star": false
   },
   {
@@ -14144,7 +14144,7 @@
     "start": "2002-03",
     "end": "2004-05",
     "total_pts": 253,
-    "total_min": 949.0,
+    "total_min": 950.0,
     "is_star": false
   },
   {
@@ -14270,7 +14270,7 @@
     "start": "1995-96",
     "end": "2004-05",
     "total_pts": 2944,
-    "total_min": 9975.0,
+    "total_min": 9967.0,
     "is_star": false
   },
   {
@@ -14279,7 +14279,7 @@
     "start": "2002-03",
     "end": "2008-09",
     "total_pts": 3206,
-    "total_min": 10302.0,
+    "total_min": 10291.0,
     "is_star": false
   },
   {
@@ -14342,7 +14342,7 @@
     "start": "1994-95",
     "end": "1999-00",
     "total_pts": 17,
-    "total_min": 67.0,
+    "total_min": 66.0,
     "is_star": false
   },
   {
@@ -14630,7 +14630,7 @@
     "start": "1988-89",
     "end": "2000-01",
     "total_pts": 4368,
-    "total_min": 12602.0,
+    "total_min": 12605.0,
     "is_star": false
   },
   {
@@ -14702,7 +14702,7 @@
     "start": "1990-91",
     "end": "2006-07",
     "total_pts": 21813,
-    "total_min": 47117.0,
+    "total_min": 47138.0,
     "is_star": true
   },
   {
@@ -14747,7 +14747,7 @@
     "start": "1995-96",
     "end": "2003-04",
     "total_pts": 4366,
-    "total_min": 9866.0,
+    "total_min": 9862.0,
     "is_star": false
   },
   {
@@ -14873,7 +14873,7 @@
     "start": "2004-05",
     "end": "2004-05",
     "total_pts": 8,
-    "total_min": 16.0,
+    "total_min": 15.0,
     "is_star": false
   },
   {
@@ -15053,7 +15053,7 @@
     "start": "1993-94",
     "end": "2004-05",
     "total_pts": 5109,
-    "total_min": 17682.0,
+    "total_min": 17673.0,
     "is_star": false
   },
   {
@@ -15062,7 +15062,7 @@
     "start": "1989-90",
     "end": "2001-02",
     "total_pts": 6925,
-    "total_min": 17432.0,
+    "total_min": 17429.0,
     "is_star": false
   },
   {
@@ -15215,7 +15215,7 @@
     "start": "1998-99",
     "end": "1998-99",
     "total_pts": 80,
-    "total_min": 236.0,
+    "total_min": 238.0,
     "is_star": false
   },
   {
@@ -15269,7 +15269,7 @@
     "start": "1993-94",
     "end": "1997-98",
     "total_pts": 80,
-    "total_min": 420.0,
+    "total_min": 419.0,
     "is_star": false
   },
   {
@@ -15287,7 +15287,7 @@
     "start": "2001-02",
     "end": "2014-15",
     "total_pts": 9933,
-    "total_min": 24732.0,
+    "total_min": 24736.0,
     "is_star": true
   },
   {
@@ -15296,7 +15296,7 @@
     "start": "1985-86",
     "end": "1998-99",
     "total_pts": 11736,
-    "total_min": 26092.0,
+    "total_min": 26091.0,
     "is_star": false
   },
   {
@@ -15305,7 +15305,7 @@
     "start": "1998-99",
     "end": "2000-01",
     "total_pts": 566,
-    "total_min": 1829.0,
+    "total_min": 1824.0,
     "is_star": false
   },
   {
@@ -15332,7 +15332,7 @@
     "start": "1993-94",
     "end": "1999-00",
     "total_pts": 3020,
-    "total_min": 6722.0,
+    "total_min": 6725.0,
     "is_star": false
   },
   {
@@ -15377,7 +15377,7 @@
     "start": "2001-02",
     "end": "2011-12",
     "total_pts": 11402,
-    "total_min": 19350.0,
+    "total_min": 19356.0,
     "is_star": true
   },
   {
@@ -15458,7 +15458,7 @@
     "start": "1994-95",
     "end": "2004-05",
     "total_pts": 14234,
-    "total_min": 25342.0,
+    "total_min": 25355.0,
     "is_star": true
   },
   {
@@ -15503,7 +15503,7 @@
     "start": "2002-03",
     "end": "2007-08",
     "total_pts": 3670,
-    "total_min": 8825.0,
+    "total_min": 8823.0,
     "is_star": false
   },
   {
@@ -15557,7 +15557,7 @@
     "start": "1994-95",
     "end": "2012-13",
     "total_pts": 17137,
-    "total_min": 34778.0,
+    "total_min": 34780.0,
     "is_star": true
   },
   {
@@ -15575,7 +15575,7 @@
     "start": "1988-89",
     "end": "2002-03",
     "total_pts": 9518,
-    "total_min": 28518.0,
+    "total_min": 28529.0,
     "is_star": false
   },
   {
@@ -15629,7 +15629,7 @@
     "start": "1987-88",
     "end": "1997-98",
     "total_pts": 4953,
-    "total_min": 14043.0,
+    "total_min": 14042.0,
     "is_star": false
   },
   {
@@ -15638,7 +15638,7 @@
     "start": "1991-92",
     "end": "2001-02",
     "total_pts": 5497,
-    "total_min": 15846.0,
+    "total_min": 15855.0,
     "is_star": false
   },
   {
@@ -15665,7 +15665,7 @@
     "start": "1999-00",
     "end": "2008-09",
     "total_pts": 2878,
-    "total_min": 10890.0,
+    "total_min": 10888.0,
     "is_star": false
   },
   {
@@ -15800,7 +15800,7 @@
     "start": "1994-95",
     "end": "1998-99",
     "total_pts": 1902,
-    "total_min": 5145.0,
+    "total_min": 5146.0,
     "is_star": false
   },
   {
@@ -15827,7 +15827,7 @@
     "start": "1995-96",
     "end": "2005-06",
     "total_pts": 3512,
-    "total_min": 14751.0,
+    "total_min": 14753.0,
     "is_star": false
   },
   {
@@ -15998,7 +15998,7 @@
     "start": "2002-03",
     "end": "2002-03",
     "total_pts": 0,
-    "total_min": 4.0,
+    "total_min": 3.0,
     "is_star": false
   },
   {
@@ -16025,7 +16025,7 @@
     "start": "2004-05",
     "end": "2005-06",
     "total_pts": 70,
-    "total_min": 316.0,
+    "total_min": 312.0,
     "is_star": false
   },
   {
@@ -16034,7 +16034,7 @@
     "start": "1984-85",
     "end": "2001-02",
     "total_pts": 26946,
-    "total_min": 44218.0,
+    "total_min": 44212.0,
     "is_star": true
   },
   {
@@ -16142,7 +16142,7 @@
     "start": "1993-94",
     "end": "1997-98",
     "total_pts": 840,
-    "total_min": 1923.0,
+    "total_min": 1921.0,
     "is_star": false
   },
   {
@@ -16268,7 +16268,7 @@
     "start": "1988-89",
     "end": "1998-99",
     "total_pts": 7781,
-    "total_min": 20513.0,
+    "total_min": 20506.0,
     "is_star": false
   },
   {
@@ -16349,7 +16349,7 @@
     "start": "1989-90",
     "end": "1999-00",
     "total_pts": 1967,
-    "total_min": 7201.0,
+    "total_min": 7198.0,
     "is_star": false
   },
   {
@@ -16358,7 +16358,7 @@
     "start": "2000-01",
     "end": "2014-15",
     "total_pts": 11022,
-    "total_min": 26700.0,
+    "total_min": 26717.0,
     "is_star": false
   },
   {
@@ -16421,7 +16421,7 @@
     "start": "1990-91",
     "end": "1997-98",
     "total_pts": 1292,
-    "total_min": 2707.0,
+    "total_min": 2708.0,
     "is_star": false
   },
   {
@@ -16484,7 +16484,7 @@
     "start": "1981-82",
     "end": "1998-99",
     "total_pts": 11944,
-    "total_min": 28484.0,
+    "total_min": 28480.0,
     "is_star": false
   },
   {
@@ -16520,7 +16520,7 @@
     "start": "1988-89",
     "end": "2000-01",
     "total_pts": 14470,
-    "total_min": 32037.0,
+    "total_min": 32034.0,
     "is_star": true
   },
   {
@@ -16565,7 +16565,7 @@
     "start": "1987-88",
     "end": "2003-04",
     "total_pts": 12996,
-    "total_min": 38625.0,
+    "total_min": 38616.0,
     "is_star": true
   },
   {
@@ -16574,7 +16574,7 @@
     "start": "2004-05",
     "end": "2004-05",
     "total_pts": 42,
-    "total_min": 104.0,
+    "total_min": 102.0,
     "is_star": false
   },
   {
@@ -16610,7 +16610,7 @@
     "start": "1986-87",
     "end": "1998-99",
     "total_pts": 9784,
-    "total_min": 26328.0,
+    "total_min": 26330.0,
     "is_star": false
   },
   {
@@ -16628,7 +16628,7 @@
     "start": "1994-95",
     "end": "2005-06",
     "total_pts": 5116,
-    "total_min": 16016.0,
+    "total_min": 16012.0,
     "is_star": false
   },
   {
@@ -16727,7 +16727,7 @@
     "start": "1992-93",
     "end": "2003-04",
     "total_pts": 5583,
-    "total_min": 15144.0,
+    "total_min": 15143.0,
     "is_star": false
   },
   {
@@ -16817,7 +16817,7 @@
     "start": "2004-05",
     "end": "2004-05",
     "total_pts": 0,
-    "total_min": 12.0,
+    "total_min": 11.0,
     "is_star": false
   },
   {
@@ -16835,7 +16835,7 @@
     "start": "2002-03",
     "end": "2002-03",
     "total_pts": 78,
-    "total_min": 244.0,
+    "total_min": 240.0,
     "is_star": false
   },
   {
@@ -16853,7 +16853,7 @@
     "start": "1991-92",
     "end": "2001-02",
     "total_pts": 3285,
-    "total_min": 8348.0,
+    "total_min": 8351.0,
     "is_star": false
   },
   {
@@ -16907,7 +16907,7 @@
     "start": "1999-00",
     "end": "2001-02",
     "total_pts": 15,
-    "total_min": 68.0,
+    "total_min": 66.0,
     "is_star": false
   },
   {
@@ -16916,7 +16916,7 @@
     "start": "2000-01",
     "end": "2007-08",
     "total_pts": 1930,
-    "total_min": 7647.0,
+    "total_min": 7634.0,
     "is_star": false
   },
   {
@@ -17105,7 +17105,7 @@
     "start": "1993-94",
     "end": "2001-02",
     "total_pts": 9405,
-    "total_min": 17854.0,
+    "total_min": 17860.0,
     "is_star": false
   },
   {
@@ -17249,7 +17249,7 @@
     "start": "1994-95",
     "end": "1997-98",
     "total_pts": 198,
-    "total_min": 1428.0,
+    "total_min": 1427.0,
     "is_star": false
   },
   {
@@ -17294,7 +17294,7 @@
     "start": "2002-03",
     "end": "2003-04",
     "total_pts": 646,
-    "total_min": 1946.0,
+    "total_min": 1939.0,
     "is_star": false
   },
   {
@@ -17312,7 +17312,7 @@
     "start": "1998-99",
     "end": "1998-99",
     "total_pts": 97,
-    "total_min": 331.0,
+    "total_min": 332.0,
     "is_star": false
   },
   {
@@ -17321,7 +17321,7 @@
     "start": "1989-90",
     "end": "2000-01",
     "total_pts": 5680,
-    "total_min": 15370.0,
+    "total_min": 15371.0,
     "is_star": false
   },
   {
@@ -17366,7 +17366,7 @@
     "start": "2004-05",
     "end": "2019-20",
     "total_pts": 12148,
-    "total_min": 26273.0,
+    "total_min": 26271.0,
     "is_star": false
   },
   {
@@ -17474,7 +17474,7 @@
     "start": "2000-01",
     "end": "2004-05",
     "total_pts": 329,
-    "total_min": 1065.0,
+    "total_min": 1064.0,
     "is_star": false
   },
   {
@@ -17690,7 +17690,7 @@
     "start": "2004-05",
     "end": "2006-07",
     "total_pts": 343,
-    "total_min": 848.0,
+    "total_min": 847.0,
     "is_star": false
   },
   {
@@ -17753,7 +17753,7 @@
     "start": "2004-05",
     "end": "2005-06",
     "total_pts": 285,
-    "total_min": 1111.0,
+    "total_min": 1112.0,
     "is_star": false
   },
   {
@@ -17816,7 +17816,7 @@
     "start": "1997-98",
     "end": "2008-09",
     "total_pts": 3463,
-    "total_min": 12662.0,
+    "total_min": 12646.0,
     "is_star": false
   },
   {
@@ -17879,7 +17879,7 @@
     "start": "1998-99",
     "end": "2004-05",
     "total_pts": 1954,
-    "total_min": 5916.0,
+    "total_min": 5910.0,
     "is_star": false
   },
   {
@@ -17996,7 +17996,7 @@
     "start": "2000-01",
     "end": "2008-09",
     "total_pts": 1814,
-    "total_min": 6439.0,
+    "total_min": 6440.0,
     "is_star": false
   },
   {
@@ -18122,7 +18122,7 @@
     "start": "1994-95",
     "end": "2006-07",
     "total_pts": 13220,
-    "total_min": 27929.0,
+    "total_min": 27949.0,
     "is_star": false
   },
   {
@@ -18185,7 +18185,7 @@
     "start": "2000-01",
     "end": "2011-12",
     "total_pts": 4917,
-    "total_min": 14621.0,
+    "total_min": 14648.0,
     "is_star": true
   },
   {
@@ -18194,7 +18194,7 @@
     "start": "2001-02",
     "end": "2013-14",
     "total_pts": 4652,
-    "total_min": 14443.0,
+    "total_min": 14442.0,
     "is_star": false
   },
   {
@@ -18221,7 +18221,7 @@
     "start": "2000-01",
     "end": "2019-20",
     "total_pts": 19419,
-    "total_min": 38993.0,
+    "total_min": 38987.0,
     "is_star": false
   },
   {
@@ -18230,7 +18230,7 @@
     "start": "1993-94",
     "end": "2003-04",
     "total_pts": 11644,
-    "total_min": 22766.0,
+    "total_min": 22772.0,
     "is_star": true
   },
   {
@@ -18257,7 +18257,7 @@
     "start": "2002-03",
     "end": "2006-07",
     "total_pts": 142,
-    "total_min": 630.0,
+    "total_min": 631.0,
     "is_star": false
   },
   {
@@ -18302,7 +18302,7 @@
     "start": "2004-05",
     "end": "2017-18",
     "total_pts": 9940,
-    "total_min": 24540.0,
+    "total_min": 24541.0,
     "is_star": true
   },
   {
@@ -18374,7 +18374,7 @@
     "start": "1997-98",
     "end": "1997-98",
     "total_pts": 59,
-    "total_min": 103.0,
+    "total_min": 101.0,
     "is_star": false
   },
   {
@@ -18383,7 +18383,7 @@
     "start": "1997-98",
     "end": "1998-99",
     "total_pts": 49,
-    "total_min": 92.0,
+    "total_min": 91.0,
     "is_star": false
   },
   {
@@ -18455,7 +18455,7 @@
     "start": "2003-04",
     "end": "2016-17",
     "total_pts": 3717,
-    "total_min": 11098.0,
+    "total_min": 11091.0,
     "is_star": false
   },
   {
@@ -18500,7 +18500,7 @@
     "start": "1999-00",
     "end": "2010-11",
     "total_pts": 7419,
-    "total_min": 23263.0,
+    "total_min": 23261.0,
     "is_star": false
   },
   {
@@ -18509,7 +18509,7 @@
     "start": "1993-94",
     "end": "2000-01",
     "total_pts": 2882,
-    "total_min": 6937.0,
+    "total_min": 6940.0,
     "is_star": false
   },
   {
@@ -18545,7 +18545,7 @@
     "start": "2004-05",
     "end": "2005-06",
     "total_pts": 54,
-    "total_min": 267.0,
+    "total_min": 263.0,
     "is_star": false
   },
   {
@@ -18617,7 +18617,7 @@
     "start": "1996-97",
     "end": "2000-01",
     "total_pts": 911,
-    "total_min": 4314.0,
+    "total_min": 4313.0,
     "is_star": false
   },
   {
@@ -18671,7 +18671,7 @@
     "start": "2001-02",
     "end": "2004-05",
     "total_pts": 89,
-    "total_min": 465.0,
+    "total_min": 463.0,
     "is_star": false
   },
   {
@@ -18707,7 +18707,7 @@
     "start": "2002-03",
     "end": "2014-15",
     "total_pts": 3175,
-    "total_min": 7448.0,
+    "total_min": 7441.0,
     "is_star": false
   },
   {
@@ -18923,7 +18923,7 @@
     "start": "2001-02",
     "end": "2010-11",
     "total_pts": 2095,
-    "total_min": 8542.0,
+    "total_min": 8545.0,
     "is_star": false
   },
   {
@@ -18941,7 +18941,7 @@
     "start": "2003-04",
     "end": "2009-10",
     "total_pts": 3553,
-    "total_min": 9900.0,
+    "total_min": 9901.0,
     "is_star": false
   },
   {
@@ -18968,7 +18968,7 @@
     "start": "1995-96",
     "end": "2002-03",
     "total_pts": 3368,
-    "total_min": 9051.0,
+    "total_min": 9050.0,
     "is_star": false
   },
   {
@@ -18977,7 +18977,7 @@
     "start": "2000-01",
     "end": "2004-05",
     "total_pts": 841,
-    "total_min": 2178.0,
+    "total_min": 2175.0,
     "is_star": false
   },
   {
@@ -18986,7 +18986,7 @@
     "start": "2001-02",
     "end": "2013-14",
     "total_pts": 2621,
-    "total_min": 14971.0,
+    "total_min": 14978.0,
     "is_star": false
   },
   {
@@ -19004,7 +19004,7 @@
     "start": "2003-04",
     "end": "2011-12",
     "total_pts": 3398,
-    "total_min": 9071.0,
+    "total_min": 9062.0,
     "is_star": false
   },
   {
@@ -19013,7 +19013,7 @@
     "start": "1994-95",
     "end": "2012-13",
     "total_pts": 17529,
-    "total_min": 50115.0,
+    "total_min": 50145.0,
     "is_star": true
   },
   {
@@ -19022,7 +19022,7 @@
     "start": "1997-98",
     "end": "1997-98",
     "total_pts": 26,
-    "total_min": 80.0,
+    "total_min": 79.0,
     "is_star": false
   },
   {
@@ -19058,7 +19058,7 @@
     "start": "2001-02",
     "end": "2014-15",
     "total_pts": 14644,
-    "total_min": 29243.0,
+    "total_min": 29239.0,
     "is_star": false
   },
   {
@@ -19085,7 +19085,7 @@
     "start": "1999-00",
     "end": "2017-18",
     "total_pts": 18881,
-    "total_min": 42034.0,
+    "total_min": 42030.0,
     "is_star": false
   },
   {
@@ -19103,7 +19103,7 @@
     "start": "1998-99",
     "end": "2010-11",
     "total_pts": 8266,
-    "total_min": 23193.0,
+    "total_min": 23179.0,
     "is_star": false
   },
   {
@@ -19310,7 +19310,7 @@
     "start": "2002-03",
     "end": "2002-03",
     "total_pts": 714,
-    "total_min": 1961.0,
+    "total_min": 1962.0,
     "is_star": false
   },
   {
@@ -19445,7 +19445,7 @@
     "start": "1990-91",
     "end": "1998-99",
     "total_pts": 3472,
-    "total_min": 9803.0,
+    "total_min": 9804.0,
     "is_star": true
   },
   {
@@ -19517,7 +19517,7 @@
     "start": "1999-00",
     "end": "2011-12",
     "total_pts": 3747,
-    "total_min": 15740.0,
+    "total_min": 15755.0,
     "is_star": false
   },
   {
@@ -19553,7 +19553,7 @@
     "start": "1986-87",
     "end": "1999-00",
     "total_pts": 15659,
-    "total_min": 33961.0,
+    "total_min": 33965.0,
     "is_star": true
   },
   {
@@ -19607,7 +19607,7 @@
     "start": "1996-97",
     "end": "2007-08",
     "total_pts": 5396,
-    "total_min": 15932.0,
+    "total_min": 15940.0,
     "is_star": false
   },
   {
@@ -19625,7 +19625,7 @@
     "start": "1997-98",
     "end": "1997-98",
     "total_pts": 18,
-    "total_min": 48.0,
+    "total_min": 49.0,
     "is_star": false
   },
   {
@@ -19652,7 +19652,7 @@
     "start": "1998-99",
     "end": "1998-99",
     "total_pts": 40,
-    "total_min": 185.0,
+    "total_min": 184.0,
     "is_star": false
   },
   {
@@ -19688,7 +19688,7 @@
     "start": "2001-02",
     "end": "2003-04",
     "total_pts": 88,
-    "total_min": 269.0,
+    "total_min": 270.0,
     "is_star": false
   },
   {
@@ -19760,7 +19760,7 @@
     "start": "1998-99",
     "end": "2007-08",
     "total_pts": 1200,
-    "total_min": 3822.0,
+    "total_min": 3820.0,
     "is_star": false
   },
   {
@@ -19778,7 +19778,7 @@
     "start": "1997-98",
     "end": "1998-99",
     "total_pts": 275,
-    "total_min": 632.0,
+    "total_min": 631.0,
     "is_star": false
   },
   {
@@ -19913,7 +19913,7 @@
     "start": "1999-00",
     "end": "2005-06",
     "total_pts": 262,
-    "total_min": 1344.0,
+    "total_min": 1332.0,
     "is_star": false
   },
   {
@@ -19922,7 +19922,7 @@
     "start": "1996-97",
     "end": "2013-14",
     "total_pts": 13309,
-    "total_min": 27369.0,
+    "total_min": 27371.0,
     "is_star": true
   },
   {
@@ -20012,7 +20012,7 @@
     "start": "1998-99",
     "end": "2008-09",
     "total_pts": 1540,
-    "total_min": 4774.0,
+    "total_min": 4770.0,
     "is_star": false
   },
   {
@@ -20030,7 +20030,7 @@
     "start": "1984-85",
     "end": "2000-01",
     "total_pts": 11825,
-    "total_min": 28114.0,
+    "total_min": 28119.0,
     "is_star": false
   },
   {
@@ -20048,7 +20048,7 @@
     "start": "2000-01",
     "end": "2004-05",
     "total_pts": 386,
-    "total_min": 1393.0,
+    "total_min": 1380.0,
     "is_star": false
   },
   {
@@ -20075,7 +20075,7 @@
     "start": "1996-97",
     "end": "2004-05",
     "total_pts": 3865,
-    "total_min": 12747.0,
+    "total_min": 12734.0,
     "is_star": false
   },
   {
@@ -20237,7 +20237,7 @@
     "start": "1995-96",
     "end": "2012-13",
     "total_pts": 16409,
-    "total_min": 30226.0,
+    "total_min": 30229.0,
     "is_star": true
   },
   {
@@ -20264,7 +20264,7 @@
     "start": "2001-02",
     "end": "2002-03",
     "total_pts": 204,
-    "total_min": 1059.0,
+    "total_min": 1058.0,
     "is_star": false
   },
   {
@@ -20507,7 +20507,7 @@
     "start": "1992-93",
     "end": "2005-06",
     "total_pts": 12690,
-    "total_min": 29067.0,
+    "total_min": 29077.0,
     "is_star": false
   },
   {
@@ -20606,7 +20606,7 @@
     "start": "1994-95",
     "end": "2000-01",
     "total_pts": 1072,
-    "total_min": 5931.0,
+    "total_min": 5926.0,
     "is_star": false
   },
   {
@@ -20903,7 +20903,7 @@
     "start": "2002-03",
     "end": "2005-06",
     "total_pts": 1519,
-    "total_min": 4600.0,
+    "total_min": 4602.0,
     "is_star": false
   },
   {
@@ -21083,7 +21083,7 @@
     "start": "1985-86",
     "end": "1998-99",
     "total_pts": 16402,
-    "total_min": 35141.0,
+    "total_min": 35145.0,
     "is_star": true
   },
   {
@@ -21164,7 +21164,7 @@
     "start": "2001-02",
     "end": "2021-22",
     "total_pts": 20407,
-    "total_min": 44235.0,
+    "total_min": 44236.0,
     "is_star": true
   },
   {
@@ -21182,7 +21182,7 @@
     "start": "1985-86",
     "end": "1999-00",
     "total_pts": 4666,
-    "total_min": 14713.0,
+    "total_min": 14709.0,
     "is_star": false
   },
   {
@@ -21254,7 +21254,7 @@
     "start": "1995-96",
     "end": "2010-11",
     "total_pts": 11208,
-    "total_min": 27022.0,
+    "total_min": 27041.0,
     "is_star": false
   },
   {
@@ -21308,7 +21308,7 @@
     "start": "1987-88",
     "end": "1998-99",
     "total_pts": 2485,
-    "total_min": 9634.0,
+    "total_min": 9635.0,
     "is_star": false
   },
   {
@@ -21389,7 +21389,7 @@
     "start": "2000-01",
     "end": "2012-13",
     "total_pts": 2293,
-    "total_min": 11734.0,
+    "total_min": 11724.0,
     "is_star": false
   },
   {
@@ -21443,7 +21443,7 @@
     "start": "1995-96",
     "end": "2002-03",
     "total_pts": 1837,
-    "total_min": 4811.0,
+    "total_min": 4815.0,
     "is_star": false
   },
   {
@@ -21542,7 +21542,7 @@
     "start": "1999-00",
     "end": "1999-00",
     "total_pts": 37,
-    "total_min": 185.0,
+    "total_min": 184.0,
     "is_star": false
   },
   {
@@ -21560,7 +21560,7 @@
     "start": "1995-96",
     "end": "2000-01",
     "total_pts": 41,
-    "total_min": 141.0,
+    "total_min": 143.0,
     "is_star": false
   },
   {
@@ -21596,7 +21596,7 @@
     "start": "1992-93",
     "end": "2002-03",
     "total_pts": 1903,
-    "total_min": 5795.0,
+    "total_min": 5796.0,
     "is_star": false
   },
   {
@@ -21632,7 +21632,7 @@
     "start": "2004-05",
     "end": "2005-06",
     "total_pts": 99,
-    "total_min": 435.0,
+    "total_min": 431.0,
     "is_star": false
   },
   {
@@ -21938,7 +21938,7 @@
     "start": "1986-87",
     "end": "1999-00",
     "total_pts": 5228,
-    "total_min": 16524.0,
+    "total_min": 16526.0,
     "is_star": false
   },
   {
@@ -21947,7 +21947,7 @@
     "start": "2002-03",
     "end": "2014-15",
     "total_pts": 8292,
-    "total_min": 23672.0,
+    "total_min": 23642.0,
     "is_star": false
   },
   {
@@ -21983,7 +21983,7 @@
     "start": "1988-89",
     "end": "2001-02",
     "total_pts": 10829,
-    "total_min": 23519.0,
+    "total_min": 23525.0,
     "is_star": true
   },
   {
@@ -21992,7 +21992,7 @@
     "start": "1984-85",
     "end": "2002-03",
     "total_pts": 19711,
-    "total_min": 47766.0,
+    "total_min": 47761.0,
     "is_star": true
   },
   {
@@ -22019,7 +22019,7 @@
     "start": "1997-98",
     "end": "2005-06",
     "total_pts": 560,
-    "total_min": 2252.0,
+    "total_min": 2249.0,
     "is_star": false
   },
   {
@@ -22100,7 +22100,7 @@
     "start": "1996-97",
     "end": "2003-04",
     "total_pts": 2901,
-    "total_min": 6143.0,
+    "total_min": 6132.0,
     "is_star": false
   },
   {
@@ -22316,7 +22316,7 @@
     "start": "1986-87",
     "end": "2001-02",
     "total_pts": 12740,
-    "total_min": 28438.0,
+    "total_min": 28441.0,
     "is_star": false
   },
   {
@@ -22352,7 +22352,7 @@
     "start": "1997-98",
     "end": "1999-00",
     "total_pts": 256,
-    "total_min": 866.0,
+    "total_min": 864.0,
     "is_star": false
   },
   {
@@ -22388,7 +22388,7 @@
     "start": "1992-93",
     "end": "2005-06",
     "total_pts": 4715,
-    "total_min": 13880.0,
+    "total_min": 13869.0,
     "is_star": false
   },
   {
@@ -22478,7 +22478,7 @@
     "start": "1999-00",
     "end": "2009-10",
     "total_pts": 1453,
-    "total_min": 3845.0,
+    "total_min": 3842.0,
     "is_star": false
   },
   {
@@ -22820,7 +22820,7 @@
     "start": "2001-02",
     "end": "2002-03",
     "total_pts": 30,
-    "total_min": 124.0,
+    "total_min": 123.0,
     "is_star": false
   },
   {
@@ -22847,7 +22847,7 @@
     "start": "2004-05",
     "end": "2013-14",
     "total_pts": 3548,
-    "total_min": 10433.0,
+    "total_min": 10428.0,
     "is_star": false
   },
   {
@@ -22865,7 +22865,7 @@
     "start": "2003-04",
     "end": "2011-12",
     "total_pts": 156,
-    "total_min": 497.0,
+    "total_min": 488.0,
     "is_star": false
   },
   {
@@ -22937,7 +22937,7 @@
     "start": "2003-04",
     "end": "2012-13",
     "total_pts": 7270,
-    "total_min": 15350.0,
+    "total_min": 15345.0,
     "is_star": true
   },
   {
@@ -23045,7 +23045,7 @@
     "start": "2004-05",
     "end": "2017-18",
     "total_pts": 12996,
-    "total_min": 29000.0,
+    "total_min": 29001.0,
     "is_star": false
   },
   {
@@ -23081,7 +23081,7 @@
     "start": "2002-03",
     "end": "2008-09",
     "total_pts": 3678,
-    "total_min": 8508.0,
+    "total_min": 8507.0,
     "is_star": false
   },
   {
@@ -23108,7 +23108,7 @@
     "start": "2002-03",
     "end": "2002-03",
     "total_pts": 134,
-    "total_min": 685.0,
+    "total_min": 681.0,
     "is_star": false
   },
   {
@@ -23117,7 +23117,7 @@
     "start": "1990-91",
     "end": "2001-02",
     "total_pts": 2385,
-    "total_min": 8437.0,
+    "total_min": 8431.0,
     "is_star": false
   },
   {
@@ -23234,7 +23234,7 @@
     "start": "1999-00",
     "end": "2006-07",
     "total_pts": 3325,
-    "total_min": 9782.0,
+    "total_min": 9778.0,
     "is_star": false
   },
   {
@@ -23261,7 +23261,7 @@
     "start": "2002-03",
     "end": "2006-07",
     "total_pts": 733,
-    "total_min": 3097.0,
+    "total_min": 3094.0,
     "is_star": false
   },
   {
@@ -23369,7 +23369,7 @@
     "start": "2004-05",
     "end": "2006-07",
     "total_pts": 472,
-    "total_min": 1436.0,
+    "total_min": 1430.0,
     "is_star": false
   },
   {
@@ -23432,7 +23432,7 @@
     "start": "1994-95",
     "end": "2012-13",
     "total_pts": 16159,
-    "total_min": 36647.0,
+    "total_min": 36663.0,
     "is_star": true
   },
   {
@@ -23549,7 +23549,7 @@
     "start": "2003-04",
     "end": "2007-08",
     "total_pts": 22,
-    "total_min": 84.0,
+    "total_min": 80.0,
     "is_star": false
   },
   {
@@ -23576,7 +23576,7 @@
     "start": "2002-03",
     "end": "2009-10",
     "total_pts": 2213,
-    "total_min": 5958.0,
+    "total_min": 5960.0,
     "is_star": false
   },
   {
@@ -23594,7 +23594,7 @@
     "start": "1985-86",
     "end": "2003-04",
     "total_pts": 36928,
-    "total_min": 54852.0,
+    "total_min": 54853.0,
     "is_star": true
   },
   {
@@ -23666,7 +23666,7 @@
     "start": "1997-98",
     "end": "1997-98",
     "total_pts": 40,
-    "total_min": 110.0,
+    "total_min": 112.0,
     "is_star": false
   },
   {
@@ -23729,7 +23729,7 @@
     "start": "1990-91",
     "end": "1998-99",
     "total_pts": 1852,
-    "total_min": 7979.0,
+    "total_min": 7978.0,
     "is_star": false
   },
   {
@@ -23747,7 +23747,7 @@
     "start": "2003-04",
     "end": "2013-14",
     "total_pts": 4257,
-    "total_min": 14527.0,
+    "total_min": 14531.0,
     "is_star": false
   },
   {
@@ -23756,7 +23756,7 @@
     "start": "1997-98",
     "end": "1998-99",
     "total_pts": 130,
-    "total_min": 449.0,
+    "total_min": 446.0,
     "is_star": false
   },
   {
@@ -23765,7 +23765,7 @@
     "start": "1997-98",
     "end": "1999-00",
     "total_pts": 502,
-    "total_min": 1647.0,
+    "total_min": 1650.0,
     "is_star": false
   },
   {
@@ -23837,7 +23837,7 @@
     "start": "2003-04",
     "end": "2006-07",
     "total_pts": 1105,
-    "total_min": 3719.0,
+    "total_min": 3717.0,
     "is_star": false
   },
   {
@@ -23891,7 +23891,7 @@
     "start": "1997-98",
     "end": "2005-06",
     "total_pts": 9206,
-    "total_min": 18152.0,
+    "total_min": 18162.0,
     "is_star": false
   },
   {
@@ -23981,7 +23981,7 @@
     "start": "1997-98",
     "end": "2006-07",
     "total_pts": 2960,
-    "total_min": 10615.0,
+    "total_min": 10629.0,
     "is_star": false
   },
   {
@@ -24161,7 +24161,7 @@
     "start": "1990-91",
     "end": "2004-05",
     "total_pts": 12914,
-    "total_min": 29487.0,
+    "total_min": 29491.0,
     "is_star": false
   },
   {
@@ -24188,7 +24188,7 @@
     "start": "2003-04",
     "end": "2017-18",
     "total_pts": 4214,
-    "total_min": 17162.0,
+    "total_min": 17155.0,
     "is_star": false
   },
   {
@@ -24233,7 +24233,7 @@
     "start": "1991-92",
     "end": "2004-05",
     "total_pts": 10789,
-    "total_min": 25869.0,
+    "total_min": 25874.0,
     "is_star": true
   },
   {
@@ -24341,7 +24341,7 @@
     "start": "2001-02",
     "end": "2002-03",
     "total_pts": 321,
-    "total_min": 1062.0,
+    "total_min": 1059.0,
     "is_star": false
   },
   {
@@ -24359,7 +24359,7 @@
     "start": "1999-00",
     "end": "2009-10",
     "total_pts": 5876,
-    "total_min": 17302.0,
+    "total_min": 17312.0,
     "is_star": false
   },
   {
@@ -24431,7 +24431,7 @@
     "start": "2000-01",
     "end": "2014-15",
     "total_pts": 9325,
-    "total_min": 23138.0,
+    "total_min": 23149.0,
     "is_star": true
   },
   {
@@ -24440,7 +24440,7 @@
     "start": "1998-99",
     "end": "2003-04",
     "total_pts": 2882,
-    "total_min": 7973.0,
+    "total_min": 7977.0,
     "is_star": false
   },
   {
@@ -24476,7 +24476,7 @@
     "start": "1996-97",
     "end": "2004-05",
     "total_pts": 7165,
-    "total_min": 16932.0,
+    "total_min": 16942.0,
     "is_star": false
   },
   {
@@ -24548,7 +24548,7 @@
     "start": "1988-89",
     "end": "2000-01",
     "total_pts": 6596,
-    "total_min": 15330.0,
+    "total_min": 15324.0,
     "is_star": false
   },
   {
@@ -24566,7 +24566,7 @@
     "start": "1995-96",
     "end": "2015-16",
     "total_pts": 26071,
-    "total_min": 50412.0,
+    "total_min": 50414.0,
     "is_star": true
   },
   {
@@ -24611,7 +24611,7 @@
     "start": "1987-88",
     "end": "1999-00",
     "total_pts": 13127,
-    "total_min": 25059.0,
+    "total_min": 25060.0,
     "is_star": true
   },
   {
@@ -24683,7 +24683,7 @@
     "start": "2004-05",
     "end": "2015-16",
     "total_pts": 12396,
-    "total_min": 21559.0,
+    "total_min": 21562.0,
     "is_star": false
   },
   {
@@ -24737,7 +24737,7 @@
     "start": "1997-98",
     "end": "2009-10",
     "total_pts": 2496,
-    "total_min": 10297.0,
+    "total_min": 10288.0,
     "is_star": false
   },
   {
@@ -24836,7 +24836,7 @@
     "start": "1984-85",
     "end": "2006-07",
     "total_pts": 17253,
-    "total_min": 38360.0,
+    "total_min": 38362.0,
     "is_star": true
   },
   {
@@ -24872,7 +24872,7 @@
     "start": "2000-01",
     "end": "2012-13",
     "total_pts": 5067,
-    "total_min": 14134.0,
+    "total_min": 14136.0,
     "is_star": false
   },
   {
@@ -24899,7 +24899,7 @@
     "start": "2000-01",
     "end": "2000-01",
     "total_pts": 314,
-    "total_min": 936.0,
+    "total_min": 935.0,
     "is_star": false
   },
   {
@@ -25016,7 +25016,7 @@
     "start": "2001-02",
     "end": "2002-03",
     "total_pts": 32,
-    "total_min": 134.0,
+    "total_min": 135.0,
     "is_star": false
   },
   {
@@ -25025,7 +25025,7 @@
     "start": "2003-04",
     "end": "2015-16",
     "total_pts": 9594,
-    "total_min": 27019.0,
+    "total_min": 27016.0,
     "is_star": false
   },
   {
@@ -25034,7 +25034,7 @@
     "start": "2003-04",
     "end": "2004-05",
     "total_pts": 5,
-    "total_min": 30.0,
+    "total_min": 29.0,
     "is_star": false
   },
   {
@@ -25043,7 +25043,7 @@
     "start": "2004-05",
     "end": "2007-08",
     "total_pts": 1333,
-    "total_min": 3539.0,
+    "total_min": 3534.0,
     "is_star": false
   },
   {
@@ -25052,7 +25052,7 @@
     "start": "1997-98",
     "end": "1999-00",
     "total_pts": 72,
-    "total_min": 248.0,
+    "total_min": 245.0,
     "is_star": false
   },
   {
@@ -25079,7 +25079,7 @@
     "start": "1996-97",
     "end": "2015-16",
     "total_pts": 33643,
-    "total_min": 48643.0,
+    "total_min": 48649.0,
     "is_star": true
   },
   {
@@ -25133,7 +25133,7 @@
     "start": "1998-99",
     "end": "1998-99",
     "total_pts": 13,
-    "total_min": 15.0,
+    "total_min": 16.0,
     "is_star": false
   },
   {
@@ -25142,7 +25142,7 @@
     "start": "1998-99",
     "end": "2000-01",
     "total_pts": 549,
-    "total_min": 1585.0,
+    "total_min": 1584.0,
     "is_star": false
   },
   {
@@ -25196,7 +25196,7 @@
     "start": "2004-05",
     "end": "2016-17",
     "total_pts": 5350,
-    "total_min": 14232.0,
+    "total_min": 14228.0,
     "is_star": false
   },
   {
@@ -25259,7 +25259,7 @@
     "start": "1995-96",
     "end": "2012-13",
     "total_pts": 8973,
-    "total_min": 27160.0,
+    "total_min": 27159.0,
     "is_star": false
   },
   {
@@ -25268,7 +25268,7 @@
     "start": "2001-02",
     "end": "2012-13",
     "total_pts": 4035,
-    "total_min": 13387.0,
+    "total_min": 13384.0,
     "is_star": false
   },
   {
@@ -25331,7 +25331,7 @@
     "start": "2003-04",
     "end": "2019-20",
     "total_pts": 11953,
-    "total_min": 31184.0,
+    "total_min": 31164.0,
     "is_star": true
   },
   {
@@ -25466,7 +25466,7 @@
     "start": "1992-93",
     "end": "2002-03",
     "total_pts": 7410,
-    "total_min": 17617.0,
+    "total_min": 17616.0,
     "is_star": false
   },
   {
@@ -25520,7 +25520,7 @@
     "start": "1999-00",
     "end": "2012-13",
     "total_pts": 12781,
-    "total_min": 32131.0,
+    "total_min": 32119.0,
     "is_star": false
   },
   {
@@ -25547,7 +25547,7 @@
     "start": "1994-95",
     "end": "2005-06",
     "total_pts": 8286,
-    "total_min": 18478.0,
+    "total_min": 18480.0,
     "is_star": false
   },
   {
@@ -25646,7 +25646,7 @@
     "start": "1999-00",
     "end": "2000-01",
     "total_pts": 34,
-    "total_min": 139.0,
+    "total_min": 137.0,
     "is_star": false
   },
   {
@@ -25655,7 +25655,7 @@
     "start": "1999-00",
     "end": "2005-06",
     "total_pts": 441,
-    "total_min": 1536.0,
+    "total_min": 1527.0,
     "is_star": false
   },
   {
@@ -25763,7 +25763,7 @@
     "start": "1998-99",
     "end": "2011-12",
     "total_pts": 10242,
-    "total_min": 22371.0,
+    "total_min": 22370.0,
     "is_star": false
   },
   {
@@ -25781,7 +25781,7 @@
     "start": "1991-92",
     "end": "2000-01",
     "total_pts": 11450,
-    "total_min": 25685.0,
+    "total_min": 25691.0,
     "is_star": true
   },
   {
@@ -25880,7 +25880,7 @@
     "start": "1990-91",
     "end": "2001-02",
     "total_pts": 400,
-    "total_min": 1203.0,
+    "total_min": 1202.0,
     "is_star": false
   },
   {
@@ -26033,7 +26033,7 @@
     "start": "1997-98",
     "end": "2004-05",
     "total_pts": 2031,
-    "total_min": 4725.0,
+    "total_min": 4728.0,
     "is_star": false
   },
   {
@@ -26078,7 +26078,7 @@
     "start": "1999-00",
     "end": "1999-00",
     "total_pts": 62,
-    "total_min": 167.0,
+    "total_min": 164.0,
     "is_star": false
   },
   {
@@ -26087,7 +26087,7 @@
     "start": "2003-04",
     "end": "2025-26",
     "total_pts": 43440,
-    "total_min": 61029.0,
+    "total_min": 61032.0,
     "is_star": true
   },
   {
@@ -26114,7 +26114,7 @@
     "start": "2003-04",
     "end": "2016-17",
     "total_pts": 9035,
-    "total_min": 18384.0,
+    "total_min": 18385.0,
     "is_star": false
   },
   {
@@ -26150,7 +26150,7 @@
     "start": "2000-01",
     "end": "2005-06",
     "total_pts": 2622,
-    "total_min": 5822.0,
+    "total_min": 5817.0,
     "is_star": false
   },
   {
@@ -26456,7 +26456,7 @@
     "start": "1993-94",
     "end": "2009-10",
     "total_pts": 7956,
-    "total_min": 23249.0,
+    "total_min": 23238.0,
     "is_star": false
   },
   {
@@ -26474,7 +26474,7 @@
     "start": "2003-04",
     "end": "2008-09",
     "total_pts": 582,
-    "total_min": 2108.0,
+    "total_min": 2109.0,
     "is_star": false
   },
   {
@@ -26492,7 +26492,7 @@
     "start": "2004-05",
     "end": "2004-05",
     "total_pts": 111,
-    "total_min": 433.0,
+    "total_min": 424.0,
     "is_star": false
   },
   {
@@ -26519,7 +26519,7 @@
     "start": "1992-93",
     "end": "1998-99",
     "total_pts": 423,
-    "total_min": 1183.0,
+    "total_min": 1182.0,
     "is_star": false
   },
   {
@@ -26600,7 +26600,7 @@
     "start": "2002-03",
     "end": "2005-06",
     "total_pts": 637,
-    "total_min": 1884.0,
+    "total_min": 1885.0,
     "is_star": false
   },
   {
@@ -26627,7 +26627,7 @@
     "start": "2001-02",
     "end": "2007-08",
     "total_pts": 555,
-    "total_min": 2426.0,
+    "total_min": 2413.0,
     "is_star": false
   },
   {
@@ -26636,7 +26636,7 @@
     "start": "1996-97",
     "end": "2008-09",
     "total_pts": 6191,
-    "total_min": 18538.0,
+    "total_min": 18535.0,
     "is_star": false
   },
   {
@@ -26672,7 +26672,7 @@
     "start": "1992-93",
     "end": "1999-00",
     "total_pts": 757,
-    "total_min": 5536.0,
+    "total_min": 5538.0,
     "is_star": false
   },
   {
@@ -26780,7 +26780,7 @@
     "start": "1990-91",
     "end": "2000-01",
     "total_pts": 6984,
-    "total_min": 16988.0,
+    "total_min": 16986.0,
     "is_star": false
   },
   {
@@ -26789,7 +26789,7 @@
     "start": "1991-92",
     "end": "2000-01",
     "total_pts": 4090,
-    "total_min": 12006.0,
+    "total_min": 12009.0,
     "is_star": false
   },
   {
@@ -26834,7 +26834,7 @@
     "start": "1993-94",
     "end": "2004-05",
     "total_pts": 5784,
-    "total_min": 15704.0,
+    "total_min": 15696.0,
     "is_star": false
   },
   {
@@ -26870,7 +26870,7 @@
     "start": "2004-05",
     "end": "2004-05",
     "total_pts": 35,
-    "total_min": 77.0,
+    "total_min": 74.0,
     "is_star": false
   },
   {
@@ -26978,7 +26978,7 @@
     "start": "2003-04",
     "end": "2014-15",
     "total_pts": 7740,
-    "total_min": 21624.0,
+    "total_min": 21625.0,
     "is_star": false
   },
   {
@@ -27005,7 +27005,7 @@
     "start": "2003-04",
     "end": "2012-13",
     "total_pts": 2649,
-    "total_min": 9685.0,
+    "total_min": 9667.0,
     "is_star": false
   },
   {
@@ -27032,7 +27032,7 @@
     "start": "2004-05",
     "end": "2018-19",
     "total_pts": 13361,
-    "total_min": 30942.0,
+    "total_min": 30939.0,
     "is_star": true
   },
   {
@@ -27131,7 +27131,7 @@
     "start": "2002-03",
     "end": "2008-09",
     "total_pts": 286,
-    "total_min": 831.0,
+    "total_min": 829.0,
     "is_star": false
   },
   {
@@ -27311,7 +27311,7 @@
     "start": "2001-02",
     "end": "2010-11",
     "total_pts": 2334,
-    "total_min": 7262.0,
+    "total_min": 7261.0,
     "is_star": false
   },
   {
@@ -27365,7 +27365,7 @@
     "start": "1996-97",
     "end": "2008-09",
     "total_pts": 5003,
-    "total_min": 13403.0,
+    "total_min": 13398.0,
     "is_star": false
   },
   {
@@ -27374,7 +27374,7 @@
     "start": "1992-93",
     "end": "1999-00",
     "total_pts": 4955,
-    "total_min": 11725.0,
+    "total_min": 11721.0,
     "is_star": false
   },
   {
@@ -27401,7 +27401,7 @@
     "start": "2000-01",
     "end": "2004-05",
     "total_pts": 262,
-    "total_min": 858.0,
+    "total_min": 866.0,
     "is_star": false
   },
   {
@@ -27428,7 +27428,7 @@
     "start": "2002-03",
     "end": "2017-18",
     "total_pts": 14043,
-    "total_min": 26857.0,
+    "total_min": 26867.0,
     "is_star": true
   },
   {
@@ -27491,7 +27491,7 @@
     "start": "2000-01",
     "end": "2006-07",
     "total_pts": 3238,
-    "total_min": 7573.0,
+    "total_min": 7565.0,
     "is_star": false
   },
   {
@@ -27536,7 +27536,7 @@
     "start": "2003-04",
     "end": "2010-11",
     "total_pts": 2061,
-    "total_min": 5567.0,
+    "total_min": 5562.0,
     "is_star": false
   },
   {
@@ -27554,7 +27554,7 @@
     "start": "1996-97",
     "end": "2012-13",
     "total_pts": 9262,
-    "total_min": 28680.0,
+    "total_min": 28688.0,
     "is_star": false
   },
   {
@@ -27581,7 +27581,7 @@
     "start": "2000-01",
     "end": "2005-06",
     "total_pts": 2782,
-    "total_min": 6036.0,
+    "total_min": 6038.0,
     "is_star": false
   },
   {
@@ -27752,7 +27752,7 @@
     "start": "1990-91",
     "end": "2000-01",
     "total_pts": 6265,
-    "total_min": 18655.0,
+    "total_min": 18659.0,
     "is_star": false
   },
   {
@@ -27770,7 +27770,7 @@
     "start": "2004-05",
     "end": "2005-06",
     "total_pts": 198,
-    "total_min": 569.0,
+    "total_min": 564.0,
     "is_star": false
   },
   {
@@ -27824,7 +27824,7 @@
     "start": "2000-01",
     "end": "2008-09",
     "total_pts": 4941,
-    "total_min": 13981.0,
+    "total_min": 14003.0,
     "is_star": false
   },
   {
@@ -27842,7 +27842,7 @@
     "start": "1988-89",
     "end": "2002-03",
     "total_pts": 4313,
-    "total_min": 13473.0,
+    "total_min": 13465.0,
     "is_star": false
   },
   {
@@ -27869,7 +27869,7 @@
     "start": "1995-96",
     "end": "1999-00",
     "total_pts": 1261,
-    "total_min": 3685.0,
+    "total_min": 3686.0,
     "is_star": false
   },
   {
@@ -27887,7 +27887,7 @@
     "start": "1996-97",
     "end": "1999-00",
     "total_pts": 381,
-    "total_min": 1507.0,
+    "total_min": 1504.0,
     "is_star": false
   },
   {
@@ -27896,7 +27896,7 @@
     "start": "1987-88",
     "end": "2003-04",
     "total_pts": 12489,
-    "total_min": 39117.0,
+    "total_min": 39104.0,
     "is_star": true
   },
   {
@@ -27923,7 +27923,7 @@
     "start": "1991-92",
     "end": "1998-99",
     "total_pts": 1685,
-    "total_min": 5018.0,
+    "total_min": 5019.0,
     "is_star": false
   },
   {
@@ -27932,7 +27932,7 @@
     "start": "2000-01",
     "end": "2008-09",
     "total_pts": 975,
-    "total_min": 5335.0,
+    "total_min": 5330.0,
     "is_star": false
   },
   {
@@ -27968,7 +27968,7 @@
     "start": "1997-98",
     "end": "2004-05",
     "total_pts": 285,
-    "total_min": 1633.0,
+    "total_min": 1626.0,
     "is_star": false
   },
   {
@@ -27977,7 +27977,7 @@
     "start": "1986-87",
     "end": "1997-98",
     "total_pts": 10989,
-    "total_min": 21557.0,
+    "total_min": 21554.0,
     "is_star": true
   },
   {
@@ -28022,7 +28022,7 @@
     "start": "1994-95",
     "end": "2002-03",
     "total_pts": 1281,
-    "total_min": 3417.0,
+    "total_min": 3420.0,
     "is_star": false
   },
   {
@@ -28040,7 +28040,7 @@
     "start": "1983-84",
     "end": "1999-00",
     "total_pts": 6259,
-    "total_min": 20215.0,
+    "total_min": 20208.0,
     "is_star": false
   },
   {
@@ -28103,7 +28103,7 @@
     "start": "2002-03",
     "end": "2008-09",
     "total_pts": 3193,
-    "total_min": 11246.0,
+    "total_min": 11257.0,
     "is_star": false
   },
   {
@@ -28211,7 +28211,7 @@
     "start": "2003-04",
     "end": "2012-13",
     "total_pts": 4319,
-    "total_min": 11703.0,
+    "total_min": 11706.0,
     "is_star": false
   },
   {
@@ -28274,7 +28274,7 @@
     "start": "1996-97",
     "end": "1997-98",
     "total_pts": 389,
-    "total_min": 952.0,
+    "total_min": 953.0,
     "is_star": false
   },
   {
@@ -28400,7 +28400,7 @@
     "start": "2000-01",
     "end": "2005-06",
     "total_pts": 609,
-    "total_min": 1866.0,
+    "total_min": 1861.0,
     "is_star": false
   },
   {
@@ -28418,7 +28418,7 @@
     "start": "2003-04",
     "end": "2016-17",
     "total_pts": 7589,
-    "total_min": 21965.0,
+    "total_min": 21951.0,
     "is_star": false
   },
   {
@@ -28427,7 +28427,7 @@
     "start": "2004-05",
     "end": "2015-16",
     "total_pts": 4632,
-    "total_min": 13357.0,
+    "total_min": 13348.0,
     "is_star": false
   },
   {
@@ -28445,7 +28445,7 @@
     "start": "2003-04",
     "end": "2012-13",
     "total_pts": 3013,
-    "total_min": 7587.0,
+    "total_min": 7589.0,
     "is_star": false
   },
   {
@@ -28472,7 +28472,7 @@
     "start": "2004-05",
     "end": "2006-07",
     "total_pts": 133,
-    "total_min": 588.0,
+    "total_min": 585.0,
     "is_star": false
   },
   {
@@ -28481,7 +28481,7 @@
     "start": "1992-93",
     "end": "2001-02",
     "total_pts": 5059,
-    "total_min": 12219.0,
+    "total_min": 12221.0,
     "is_star": false
   },
   {
@@ -28499,7 +28499,7 @@
     "start": "1998-99",
     "end": "2008-09",
     "total_pts": 7645,
-    "total_min": 17591.0,
+    "total_min": 17586.0,
     "is_star": false
   },
   {
@@ -28517,7 +28517,7 @@
     "start": "1996-97",
     "end": "2002-03",
     "total_pts": 2177,
-    "total_min": 7471.0,
+    "total_min": 7473.0,
     "is_star": false
   },
   {
@@ -28625,7 +28625,7 @@
     "start": "2003-04",
     "end": "2003-04",
     "total_pts": 42,
-    "total_min": 110.0,
+    "total_min": 109.0,
     "is_star": false
   },
   {
@@ -28643,7 +28643,7 @@
     "start": "2001-02",
     "end": "2011-12",
     "total_pts": 3747,
-    "total_min": 10918.0,
+    "total_min": 10909.0,
     "is_star": false
   },
   {
@@ -28688,7 +28688,7 @@
     "start": "1997-98",
     "end": "2006-07",
     "total_pts": 5889,
-    "total_min": 13325.0,
+    "total_min": 13332.0,
     "is_star": false
   },
   {
@@ -28805,7 +28805,7 @@
     "start": "2002-03",
     "end": "2011-12",
     "total_pts": 8561,
-    "total_min": 18430.0,
+    "total_min": 18437.0,
     "is_star": true
   },
   {
@@ -28922,7 +28922,7 @@
     "start": "2002-03",
     "end": "2013-14",
     "total_pts": 1992,
-    "total_min": 6002.0,
+    "total_min": 6010.0,
     "is_star": false
   },
   {
@@ -28958,7 +28958,7 @@
     "start": "2001-02",
     "end": "2003-04",
     "total_pts": 156,
-    "total_min": 493.0,
+    "total_min": 494.0,
     "is_star": false
   },
   {
@@ -28967,7 +28967,7 @@
     "start": "1999-00",
     "end": "2016-17",
     "total_pts": 13058,
-    "total_min": 31438.0,
+    "total_min": 31442.0,
     "is_star": true
   },
   {
@@ -29048,7 +29048,7 @@
     "start": "2001-02",
     "end": "2005-06",
     "total_pts": 483,
-    "total_min": 2016.0,
+    "total_min": 2010.0,
     "is_star": false
   },
   {
@@ -29066,7 +29066,7 @@
     "start": "1984-85",
     "end": "1999-00",
     "total_pts": 8278,
-    "total_min": 29710.0,
+    "total_min": 29712.0,
     "is_star": false
   },
   {
@@ -29093,7 +29093,7 @@
     "start": "1993-94",
     "end": "2004-05",
     "total_pts": 2986,
-    "total_min": 13198.0,
+    "total_min": 13202.0,
     "is_star": false
   },
   {
@@ -29111,7 +29111,7 @@
     "start": "1998-99",
     "end": "2002-03",
     "total_pts": 3257,
-    "total_min": 7492.0,
+    "total_min": 7495.0,
     "is_star": false
   },
   {
@@ -29120,7 +29120,7 @@
     "start": "1998-99",
     "end": "2007-08",
     "total_pts": 2882,
-    "total_min": 8791.0,
+    "total_min": 8783.0,
     "is_star": false
   },
   {
@@ -29129,7 +29129,7 @@
     "start": "1995-96",
     "end": "2009-10",
     "total_pts": 17306,
-    "total_min": 37995.0,
+    "total_min": 38020.0,
     "is_star": true
   },
   {
@@ -29165,7 +29165,7 @@
     "start": "1996-97",
     "end": "2000-01",
     "total_pts": 132,
-    "total_min": 639.0,
+    "total_min": 640.0,
     "is_star": false
   },
   {
@@ -29192,7 +29192,7 @@
     "start": "1984-85",
     "end": "2002-03",
     "total_pts": 32292,
-    "total_min": 41010.0,
+    "total_min": 41009.0,
     "is_star": true
   },
   {
@@ -29228,7 +29228,7 @@
     "start": "1998-99",
     "end": "2006-07",
     "total_pts": 4135,
-    "total_min": 13131.0,
+    "total_min": 13137.0,
     "is_star": false
   },
   {
@@ -29246,7 +29246,7 @@
     "start": "2000-01",
     "end": "2011-12",
     "total_pts": 11972,
-    "total_min": 20104.0,
+    "total_min": 20110.0,
     "is_star": true
   },
   {
@@ -29255,7 +29255,7 @@
     "start": "1999-00",
     "end": "2008-09",
     "total_pts": 716,
-    "total_min": 5966.0,
+    "total_min": 5952.0,
     "is_star": false
   },
   {
@@ -29273,7 +29273,7 @@
     "start": "1994-95",
     "end": "2000-01",
     "total_pts": 2527,
-    "total_min": 10544.0,
+    "total_min": 10548.0,
     "is_star": false
   },
   {
@@ -29282,7 +29282,7 @@
     "start": "1997-98",
     "end": "2004-05",
     "total_pts": 623,
-    "total_min": 3301.0,
+    "total_min": 3296.0,
     "is_star": false
   },
   {
@@ -29291,7 +29291,7 @@
     "start": "2003-04",
     "end": "2006-07",
     "total_pts": 1516,
-    "total_min": 3611.0,
+    "total_min": 3606.0,
     "is_star": false
   },
   {
@@ -29345,7 +29345,7 @@
     "start": "2003-04",
     "end": "2012-13",
     "total_pts": 4629,
-    "total_min": 11946.0,
+    "total_min": 11950.0,
     "is_star": false
   },
   {
@@ -29408,7 +29408,7 @@
     "start": "2002-03",
     "end": "2002-03",
     "total_pts": 481,
-    "total_min": 1248.0,
+    "total_min": 1250.0,
     "is_star": false
   },
   {
@@ -29417,7 +29417,7 @@
     "start": "1998-99",
     "end": "2011-12",
     "total_pts": 14698,
-    "total_min": 33958.0,
+    "total_min": 33965.0,
     "is_star": false
   },
   {
@@ -29498,7 +29498,7 @@
     "start": "2002-03",
     "end": "2016-17",
     "total_pts": 11048,
-    "total_min": 27340.0,
+    "total_min": 27346.0,
     "is_star": false
   },
   {
@@ -29669,7 +29669,7 @@
     "start": "2000-01",
     "end": "2016-17",
     "total_pts": 10973,
-    "total_min": 27817.0,
+    "total_min": 27813.0,
     "is_star": false
   },
   {
@@ -29750,7 +29750,7 @@
     "start": "2000-01",
     "end": "2001-02",
     "total_pts": 272,
-    "total_min": 863.0,
+    "total_min": 859.0,
     "is_star": false
   },
   {
@@ -29831,7 +29831,7 @@
     "start": "2000-01",
     "end": "2000-01",
     "total_pts": 51,
-    "total_min": 180.0,
+    "total_min": 179.0,
     "is_star": false
   },
   {
@@ -29876,7 +29876,7 @@
     "start": "2002-03",
     "end": "2009-10",
     "total_pts": 591,
-    "total_min": 2238.0,
+    "total_min": 2227.0,
     "is_star": false
   },
   {
@@ -29912,7 +29912,7 @@
     "start": "1998-99",
     "end": "2011-12",
     "total_pts": 3257,
-    "total_min": 10257.0,
+    "total_min": 10246.0,
     "is_star": false
   },
   {
@@ -30002,7 +30002,7 @@
     "start": "1999-00",
     "end": "2005-06",
     "total_pts": 2243,
-    "total_min": 8421.0,
+    "total_min": 8410.0,
     "is_star": false
   },
   {
@@ -30056,7 +30056,7 @@
     "start": "1999-00",
     "end": "1999-00",
     "total_pts": 33,
-    "total_min": 90.0,
+    "total_min": 89.0,
     "is_star": false
   },
   {
@@ -30110,7 +30110,7 @@
     "start": "1993-94",
     "end": "2003-04",
     "total_pts": 1868,
-    "total_min": 5461.0,
+    "total_min": 5464.0,
     "is_star": false
   },
   {
@@ -30173,7 +30173,7 @@
     "start": "2003-04",
     "end": "2015-16",
     "total_pts": 10759,
-    "total_min": 23870.0,
+    "total_min": 23880.0,
     "is_star": true
   },
   {
@@ -30236,7 +30236,7 @@
     "start": "1994-95",
     "end": "2002-03",
     "total_pts": 2884,
-    "total_min": 7627.0,
+    "total_min": 7629.0,
     "is_star": false
   },
   {
@@ -30245,7 +30245,7 @@
     "start": "1996-97",
     "end": "2005-06",
     "total_pts": 2272,
-    "total_min": 7638.0,
+    "total_min": 7626.0,
     "is_star": false
   },
   {
@@ -30254,7 +30254,7 @@
     "start": "1989-90",
     "end": "2001-02",
     "total_pts": 11962,
-    "total_min": 31027.0,
+    "total_min": 31022.0,
     "is_star": true
   },
   {
@@ -30290,7 +30290,7 @@
     "start": "2000-01",
     "end": "2010-11",
     "total_pts": 7628,
-    "total_min": 19371.0,
+    "total_min": 19367.0,
     "is_star": false
   },
   {
@@ -30614,7 +30614,7 @@
     "start": "2002-03",
     "end": "2002-03",
     "total_pts": 23,
-    "total_min": 76.0,
+    "total_min": 78.0,
     "is_star": false
   },
   {
@@ -30632,7 +30632,7 @@
     "start": "1986-87",
     "end": "1997-98",
     "total_pts": 4733,
-    "total_min": 20466.0,
+    "total_min": 20463.0,
     "is_star": false
   },
   {
@@ -30731,7 +30731,7 @@
     "start": "1998-99",
     "end": "2015-16",
     "total_pts": 5827,
-    "total_min": 15889.0,
+    "total_min": 15907.0,
     "is_star": false
   },
   {
@@ -30767,7 +30767,7 @@
     "start": "1998-99",
     "end": "1998-99",
     "total_pts": 8,
-    "total_min": 56.0,
+    "total_min": 58.0,
     "is_star": false
   },
   {
@@ -30821,7 +30821,7 @@
     "start": "2004-05",
     "end": "2010-11",
     "total_pts": 4210,
-    "total_min": 10548.0,
+    "total_min": 10550.0,
     "is_star": false
   },
   {
@@ -30830,7 +30830,7 @@
     "start": "2002-03",
     "end": "2018-19",
     "total_pts": 10909,
-    "total_min": 25237.0,
+    "total_min": 25243.0,
     "is_star": false
   },
   {
@@ -30857,7 +30857,7 @@
     "start": "1989-90",
     "end": "2001-02",
     "total_pts": 11529,
-    "total_min": 24924.0,
+    "total_min": 24926.0,
     "is_star": false
   },
   {
@@ -30875,7 +30875,7 @@
     "start": "2004-05",
     "end": "2017-18",
     "total_pts": 5359,
-    "total_min": 18600.0,
+    "total_min": 18604.0,
     "is_star": false
   },
   {
@@ -30938,7 +30938,7 @@
     "start": "1993-94",
     "end": "2005-06",
     "total_pts": 12658,
-    "total_min": 28982.0,
+    "total_min": 28983.0,
     "is_star": true
   },
   {
@@ -31118,7 +31118,7 @@
     "start": "2002-03",
     "end": "2005-06",
     "total_pts": 507,
-    "total_min": 1946.0,
+    "total_min": 1939.0,
     "is_star": false
   },
   {
@@ -31361,7 +31361,7 @@
     "start": "1999-00",
     "end": "2004-05",
     "total_pts": 510,
-    "total_min": 1511.0,
+    "total_min": 1512.0,
     "is_star": false
   },
   {
@@ -31415,7 +31415,7 @@
     "start": "1987-88",
     "end": "2003-04",
     "total_pts": 8265,
-    "total_min": 24880.0,
+    "total_min": 24878.0,
     "is_star": false
   },
   {
@@ -31496,7 +31496,7 @@
     "start": "2000-01",
     "end": "2002-03",
     "total_pts": 127,
-    "total_min": 588.0,
+    "total_min": 586.0,
     "is_star": false
   },
   {
@@ -31505,7 +31505,7 @@
     "start": "2003-04",
     "end": "2004-05",
     "total_pts": 37,
-    "total_min": 214.0,
+    "total_min": 211.0,
     "is_star": false
   },
   {
@@ -31631,7 +31631,7 @@
     "start": "2001-02",
     "end": "2002-03",
     "total_pts": 442,
-    "total_min": 1186.0,
+    "total_min": 1181.0,
     "is_star": false
   },
   {
@@ -31676,7 +31676,7 @@
     "start": "1996-97",
     "end": "2007-08",
     "total_pts": 5212,
-    "total_min": 13924.0,
+    "total_min": 13925.0,
     "is_star": false
   },
   {
@@ -31721,7 +31721,7 @@
     "start": "1984-85",
     "end": "2000-01",
     "total_pts": 17599,
-    "total_min": 39824.0,
+    "total_min": 39823.0,
     "is_star": true
   },
   {
@@ -31775,7 +31775,7 @@
     "start": "1993-94",
     "end": "2007-08",
     "total_pts": 9870,
-    "total_min": 33826.0,
+    "total_min": 33839.0,
     "is_star": false
   },
   {
@@ -31865,7 +31865,7 @@
     "start": "2004-05",
     "end": "2006-07",
     "total_pts": 219,
-    "total_min": 879.0,
+    "total_min": 876.0,
     "is_star": false
   },
   {
@@ -31901,7 +31901,7 @@
     "start": "2002-03",
     "end": "2006-07",
     "total_pts": 468,
-    "total_min": 1293.0,
+    "total_min": 1296.0,
     "is_star": false
   },
   {
@@ -31955,7 +31955,7 @@
     "start": "1998-99",
     "end": "2007-08",
     "total_pts": 4017,
-    "total_min": 11055.0,
+    "total_min": 11058.0,
     "is_star": false
   },
   {
@@ -32027,7 +32027,7 @@
     "start": "1985-86",
     "end": "2001-02",
     "total_pts": 24815,
-    "total_min": 40594.0,
+    "total_min": 40588.0,
     "is_star": true
   },
   {
@@ -32090,7 +32090,7 @@
     "start": "2001-02",
     "end": "2018-19",
     "total_pts": 20894,
-    "total_min": 41002.0,
+    "total_min": 40982.0,
     "is_star": true
   },
   {
@@ -32144,7 +32144,7 @@
     "start": "1998-99",
     "end": "2003-04",
     "total_pts": 29,
-    "total_min": 111.0,
+    "total_min": 109.0,
     "is_star": false
   },
   {
@@ -32207,7 +32207,7 @@
     "start": "2000-01",
     "end": "2000-01",
     "total_pts": 262,
-    "total_min": 595.0,
+    "total_min": 593.0,
     "is_star": false
   },
   {
@@ -32261,7 +32261,7 @@
     "start": "1998-99",
     "end": "2016-17",
     "total_pts": 26397,
-    "total_min": 45879.0,
+    "total_min": 45887.0,
     "is_star": true
   },
   {
@@ -32306,7 +32306,7 @@
     "start": "2002-03",
     "end": "2004-05",
     "total_pts": 33,
-    "total_min": 121.0,
+    "total_min": 120.0,
     "is_star": false
   },
   {
@@ -32378,7 +32378,7 @@
     "start": "2004-05",
     "end": "2005-06",
     "total_pts": 4,
-    "total_min": 28.0,
+    "total_min": 26.0,
     "is_star": false
   },
   {
@@ -32405,7 +32405,7 @@
     "start": "1998-99",
     "end": "2010-11",
     "total_pts": 13647,
-    "total_min": 26966.0,
+    "total_min": 26977.0,
     "is_star": true
   },
   {
@@ -32423,7 +32423,7 @@
     "start": "2000-01",
     "end": "2002-03",
     "total_pts": 20,
-    "total_min": 187.0,
+    "total_min": 185.0,
     "is_star": false
   },
   {
@@ -32477,7 +32477,7 @@
     "start": "1989-90",
     "end": "2000-01",
     "total_pts": 4494,
-    "total_min": 11592.0,
+    "total_min": 11590.0,
     "is_star": false
   },
   {
@@ -32495,7 +32495,7 @@
     "start": "1991-92",
     "end": "1999-00",
     "total_pts": 2494,
-    "total_min": 8394.0,
+    "total_min": 8400.0,
     "is_star": false
   },
   {
@@ -32522,7 +32522,7 @@
     "start": "1986-87",
     "end": "1997-98",
     "total_pts": 1804,
-    "total_min": 6039.0,
+    "total_min": 6038.0,
     "is_star": false
   },
   {
@@ -32801,7 +32801,7 @@
     "start": "1989-90",
     "end": "1998-99",
     "total_pts": 7083,
-    "total_min": 19400.0,
+    "total_min": 19406.0,
     "is_star": false
   },
   {
@@ -32810,7 +32810,7 @@
     "start": "1993-94",
     "end": "2003-04",
     "total_pts": 3726,
-    "total_min": 12580.0,
+    "total_min": 12585.0,
     "is_star": false
   },
   {
@@ -32846,7 +32846,7 @@
     "start": "2001-02",
     "end": "2004-05",
     "total_pts": 2187,
-    "total_min": 5544.0,
+    "total_min": 5546.0,
     "is_star": false
   },
   {
@@ -32864,7 +32864,7 @@
     "start": "1996-97",
     "end": "1997-98",
     "total_pts": 255,
-    "total_min": 525.0,
+    "total_min": 528.0,
     "is_star": false
   },
   {
@@ -32900,7 +32900,7 @@
     "start": "2000-01",
     "end": "2012-13",
     "total_pts": 8032,
-    "total_min": 20787.0,
+    "total_min": 20793.0,
     "is_star": false
   },
   {
@@ -32936,7 +32936,7 @@
     "start": "1999-00",
     "end": "2003-04",
     "total_pts": 567,
-    "total_min": 1850.0,
+    "total_min": 1849.0,
     "is_star": false
   },
   {
@@ -33017,7 +33017,7 @@
     "start": "2004-05",
     "end": "2010-11",
     "total_pts": 1863,
-    "total_min": 8453.0,
+    "total_min": 8437.0,
     "is_star": false
   },
   {
@@ -33026,7 +33026,7 @@
     "start": "2002-03",
     "end": "2005-06",
     "total_pts": 691,
-    "total_min": 2058.0,
+    "total_min": 2052.0,
     "is_star": false
   },
   {
@@ -33057,15 +33057,6 @@
     "is_star": false
   },
   {
-    "id": 1630612,
-    "name": "RJ Nembhard Jr.",
-    "start": "2021-22",
-    "end": "2021-22",
-    "total_pts": 15,
-    "total_min": 63.0,
-    "is_star": false
-  },
-  {
     "id": 78448,
     "name": "Rabbit Walthour",
     "start": "1953-54",
@@ -33089,7 +33080,7 @@
     "start": "1998-99",
     "end": "2007-08",
     "total_pts": 5690,
-    "total_min": 14549.0,
+    "total_min": 14548.0,
     "is_star": false
   },
   {
@@ -33107,7 +33098,7 @@
     "start": "2004-05",
     "end": "2006-07",
     "total_pts": 389,
-    "total_min": 1586.0,
+    "total_min": 1585.0,
     "is_star": false
   },
   {
@@ -33116,7 +33107,7 @@
     "start": "1999-00",
     "end": "2009-10",
     "total_pts": 6799,
-    "total_min": 19388.0,
+    "total_min": 19398.0,
     "is_star": false
   },
   {
@@ -33134,7 +33125,7 @@
     "start": "2000-01",
     "end": "2011-12",
     "total_pts": 6998,
-    "total_min": 19815.0,
+    "total_min": 19826.0,
     "is_star": false
   },
   {
@@ -33260,7 +33251,7 @@
     "start": "1999-00",
     "end": "1999-00",
     "total_pts": 0,
-    "total_min": 1.0,
+    "total_min": 0.0,
     "is_star": false
   },
   {
@@ -33314,7 +33305,7 @@
     "start": "1991-92",
     "end": "2002-03",
     "total_pts": 3148,
-    "total_min": 11537.0,
+    "total_min": 11539.0,
     "is_star": false
   },
   {
@@ -33350,7 +33341,7 @@
     "start": "1996-97",
     "end": "2006-07",
     "total_pts": 773,
-    "total_min": 2685.0,
+    "total_min": 2684.0,
     "is_star": false
   },
   {
@@ -33413,7 +33404,7 @@
     "start": "1998-99",
     "end": "2013-14",
     "total_pts": 15579,
-    "total_min": 33544.0,
+    "total_min": 33554.0,
     "is_star": true
   },
   {
@@ -33422,7 +33413,7 @@
     "start": "1995-96",
     "end": "2012-13",
     "total_pts": 16006,
-    "total_min": 36251.0,
+    "total_min": 36270.0,
     "is_star": true
   },
   {
@@ -33440,7 +33431,7 @@
     "start": "1998-99",
     "end": "2009-10",
     "total_pts": 5519,
-    "total_min": 17983.0,
+    "total_min": 18000.0,
     "is_star": false
   },
   {
@@ -33458,7 +33449,7 @@
     "start": "2002-03",
     "end": "2015-16",
     "total_pts": 6092,
-    "total_min": 17220.0,
+    "total_min": 17216.0,
     "is_star": false
   },
   {
@@ -33476,7 +33467,7 @@
     "start": "2003-04",
     "end": "2004-05",
     "total_pts": 733,
-    "total_min": 2137.0,
+    "total_min": 2139.0,
     "is_star": false
   },
   {
@@ -33512,7 +33503,7 @@
     "start": "1996-97",
     "end": "2013-14",
     "total_pts": 24505,
-    "total_min": 46350.0,
+    "total_min": 46367.0,
     "is_star": true
   },
   {
@@ -33719,7 +33710,7 @@
     "start": "2003-04",
     "end": "2005-06",
     "total_pts": 123,
-    "total_min": 601.0,
+    "total_min": 589.0,
     "is_star": false
   },
   {
@@ -33755,7 +33746,7 @@
     "start": "2002-03",
     "end": "2014-15",
     "total_pts": 3289,
-    "total_min": 15572.0,
+    "total_min": 15580.0,
     "is_star": false
   },
   {
@@ -33764,7 +33755,7 @@
     "start": "1997-98",
     "end": "1997-98",
     "total_pts": 6,
-    "total_min": 26.0,
+    "total_min": 24.0,
     "is_star": false
   },
   {
@@ -33809,7 +33800,7 @@
     "start": "1993-94",
     "end": "1999-00",
     "total_pts": 500,
-    "total_min": 1661.0,
+    "total_min": 1657.0,
     "is_star": false
   },
   {
@@ -33836,7 +33827,7 @@
     "start": "1987-88",
     "end": "2004-05",
     "total_pts": 25279,
-    "total_min": 47620.0,
+    "total_min": 47655.0,
     "is_star": true
   },
   {
@@ -33854,7 +33845,7 @@
     "start": "1994-95",
     "end": "2002-03",
     "total_pts": 1450,
-    "total_min": 3511.0,
+    "total_min": 3512.0,
     "is_star": false
   },
   {
@@ -33917,7 +33908,7 @@
     "start": "1988-89",
     "end": "1999-00",
     "total_pts": 9731,
-    "total_min": 19545.0,
+    "total_min": 19546.0,
     "is_star": false
   },
   {
@@ -33935,7 +33926,7 @@
     "start": "1993-94",
     "end": "1999-00",
     "total_pts": 1547,
-    "total_min": 4603.0,
+    "total_min": 4605.0,
     "is_star": false
   },
   {
@@ -34052,7 +34043,7 @@
     "start": "1999-00",
     "end": "2012-13",
     "total_pts": 15708,
-    "total_min": 29562.0,
+    "total_min": 29577.0,
     "is_star": true
   },
   {
@@ -34061,7 +34052,7 @@
     "start": "2001-02",
     "end": "2017-18",
     "total_pts": 14904,
-    "total_min": 34299.0,
+    "total_min": 34302.0,
     "is_star": false
   },
   {
@@ -34124,7 +34115,7 @@
     "start": "2003-04",
     "end": "2007-08",
     "total_pts": 502,
-    "total_min": 1471.0,
+    "total_min": 1454.0,
     "is_star": false
   },
   {
@@ -34169,7 +34160,7 @@
     "start": "1997-98",
     "end": "2005-06",
     "total_pts": 1090,
-    "total_min": 4532.0,
+    "total_min": 4511.0,
     "is_star": false
   },
   {
@@ -34196,7 +34187,7 @@
     "start": "1991-92",
     "end": "2003-04",
     "total_pts": 8966,
-    "total_min": 23720.0,
+    "total_min": 23724.0,
     "is_star": false
   },
   {
@@ -34205,7 +34196,7 @@
     "start": "1999-00",
     "end": "1999-00",
     "total_pts": 82,
-    "total_min": 224.0,
+    "total_min": 225.0,
     "is_star": false
   },
   {
@@ -34214,7 +34205,7 @@
     "start": "1980-81",
     "end": "1998-99",
     "total_pts": 7763,
-    "total_min": 25778.0,
+    "total_min": 25779.0,
     "is_star": false
   },
   {
@@ -34322,7 +34313,7 @@
     "start": "1998-99",
     "end": "2009-10",
     "total_pts": 9912,
-    "total_min": 21926.0,
+    "total_min": 21935.0,
     "is_star": false
   },
   {
@@ -34349,7 +34340,7 @@
     "start": "1982-83",
     "end": "1997-98",
     "total_pts": 14467,
-    "total_min": 23669.0,
+    "total_min": 23666.0,
     "is_star": true
   },
   {
@@ -34385,7 +34376,7 @@
     "start": "1988-89",
     "end": "1999-00",
     "total_pts": 12871,
-    "total_min": 23102.0,
+    "total_min": 23099.0,
     "is_star": true
   },
   {
@@ -34448,7 +34439,7 @@
     "start": "2002-03",
     "end": "2003-04",
     "total_pts": 51,
-    "total_min": 328.0,
+    "total_min": 324.0,
     "is_star": false
   },
   {
@@ -34502,7 +34493,7 @@
     "start": "1992-93",
     "end": "2007-08",
     "total_pts": 7715,
-    "total_min": 27069.0,
+    "total_min": 27098.0,
     "is_star": false
   },
   {
@@ -34529,7 +34520,7 @@
     "start": "1991-92",
     "end": "2003-04",
     "total_pts": 4921,
-    "total_min": 11463.0,
+    "total_min": 11457.0,
     "is_star": false
   },
   {
@@ -34583,7 +34574,7 @@
     "start": "2004-05",
     "end": "2008-09",
     "total_pts": 416,
-    "total_min": 1499.0,
+    "total_min": 1498.0,
     "is_star": false
   },
   {
@@ -34592,7 +34583,7 @@
     "start": "1998-99",
     "end": "2004-05",
     "total_pts": 2085,
-    "total_min": 6243.0,
+    "total_min": 6233.0,
     "is_star": false
   },
   {
@@ -34736,7 +34727,7 @@
     "start": "1988-89",
     "end": "2004-05",
     "total_pts": 14463,
-    "total_min": 33635.0,
+    "total_min": 33645.0,
     "is_star": true
   },
   {
@@ -34763,7 +34754,7 @@
     "start": "1999-00",
     "end": "2004-05",
     "total_pts": 1472,
-    "total_min": 4182.0,
+    "total_min": 4176.0,
     "is_star": false
   },
   {
@@ -34826,7 +34817,7 @@
     "start": "1993-94",
     "end": "2004-05",
     "total_pts": 9468,
-    "total_min": 21865.0,
+    "total_min": 21874.0,
     "is_star": false
   },
   {
@@ -34844,7 +34835,7 @@
     "start": "2001-02",
     "end": "2004-05",
     "total_pts": 1540,
-    "total_min": 3352.0,
+    "total_min": 3358.0,
     "is_star": false
   },
   {
@@ -34853,7 +34844,7 @@
     "start": "1997-98",
     "end": "1999-00",
     "total_pts": 380,
-    "total_min": 1234.0,
+    "total_min": 1236.0,
     "is_star": false
   },
   {
@@ -34889,7 +34880,7 @@
     "start": "2002-03",
     "end": "2013-14",
     "total_pts": 3289,
-    "total_min": 9146.0,
+    "total_min": 9145.0,
     "is_star": false
   },
   {
@@ -35096,7 +35087,7 @@
     "start": "1986-87",
     "end": "2000-01",
     "total_pts": 13910,
-    "total_min": 31196.0,
+    "total_min": 31199.0,
     "is_star": false
   },
   {
@@ -35150,7 +35141,7 @@
     "start": "1997-98",
     "end": "2004-05",
     "total_pts": 5892,
-    "total_min": 13419.0,
+    "total_min": 13418.0,
     "is_star": false
   },
   {
@@ -35240,7 +35231,7 @@
     "start": "2003-04",
     "end": "2010-11",
     "total_pts": 555,
-    "total_min": 1758.0,
+    "total_min": 1761.0,
     "is_star": false
   },
   {
@@ -35339,7 +35330,7 @@
     "start": "1988-89",
     "end": "1998-99",
     "total_pts": 9991,
-    "total_min": 21395.0,
+    "total_min": 21401.0,
     "is_star": false
   },
   {
@@ -35366,7 +35357,7 @@
     "start": "1998-99",
     "end": "2000-01",
     "total_pts": 817,
-    "total_min": 2130.0,
+    "total_min": 2126.0,
     "is_star": false
   },
   {
@@ -35429,7 +35420,7 @@
     "start": "2004-05",
     "end": "2013-14",
     "total_pts": 1641,
-    "total_min": 6163.0,
+    "total_min": 6168.0,
     "is_star": false
   },
   {
@@ -35487,12 +35478,21 @@
     "is_star": false
   },
   {
+    "id": 1630612,
+    "name": "Ruben Nembhard Jr.",
+    "start": "2021-22",
+    "end": "2021-22",
+    "total_pts": 15,
+    "total_min": 63.0,
+    "is_star": false
+  },
+  {
     "id": 1739,
     "name": "Ruben Patterson",
     "start": "1998-99",
     "end": "2007-08",
     "total_pts": 6953,
-    "total_min": 15956.0,
+    "total_min": 15971.0,
     "is_star": false
   },
   {
@@ -35501,7 +35501,7 @@
     "start": "2000-01",
     "end": "2002-03",
     "total_pts": 80,
-    "total_min": 329.0,
+    "total_min": 327.0,
     "is_star": false
   },
   {
@@ -35636,7 +35636,7 @@
     "start": "1997-98",
     "end": "2003-04",
     "total_pts": 486,
-    "total_min": 1563.0,
+    "total_min": 1558.0,
     "is_star": false
   },
   {
@@ -35663,7 +35663,7 @@
     "start": "1999-00",
     "end": "2009-10",
     "total_pts": 1319,
-    "total_min": 6505.0,
+    "total_min": 6480.0,
     "is_star": false
   },
   {
@@ -35780,7 +35780,7 @@
     "start": "1998-99",
     "end": "1999-00",
     "total_pts": 99,
-    "total_min": 397.0,
+    "total_min": 399.0,
     "is_star": false
   },
   {
@@ -35834,7 +35834,7 @@
     "start": "1993-94",
     "end": "2007-08",
     "total_pts": 15635,
-    "total_min": 29811.0,
+    "total_min": 29826.0,
     "is_star": true
   },
   {
@@ -35861,7 +35861,7 @@
     "start": "1998-99",
     "end": "2000-01",
     "total_pts": 283,
-    "total_min": 752.0,
+    "total_min": 745.0,
     "is_star": false
   },
   {
@@ -35888,7 +35888,7 @@
     "start": "1992-93",
     "end": "2001-02",
     "total_pts": 2011,
-    "total_min": 5030.0,
+    "total_min": 5033.0,
     "is_star": false
   },
   {
@@ -35924,7 +35924,7 @@
     "start": "1984-85",
     "end": "2000-01",
     "total_pts": 15324,
-    "total_min": 36598.0,
+    "total_min": 36601.0,
     "is_star": false
   },
   {
@@ -35996,7 +35996,7 @@
     "start": "1996-97",
     "end": "2005-06",
     "total_pts": 2376,
-    "total_min": 7610.0,
+    "total_min": 7617.0,
     "is_star": false
   },
   {
@@ -36023,7 +36023,7 @@
     "start": "2001-02",
     "end": "2014-15",
     "total_pts": 6814,
-    "total_min": 21646.0,
+    "total_min": 21657.0,
     "is_star": false
   },
   {
@@ -36095,7 +36095,7 @@
     "start": "2003-04",
     "end": "2012-13",
     "total_pts": 2787,
-    "total_min": 8887.0,
+    "total_min": 8886.0,
     "is_star": false
   },
   {
@@ -36113,7 +36113,7 @@
     "start": "2004-05",
     "end": "2016-17",
     "total_pts": 3094,
-    "total_min": 8908.0,
+    "total_min": 8907.0,
     "is_star": false
   },
   {
@@ -36140,7 +36140,7 @@
     "start": "1997-98",
     "end": "2007-08",
     "total_pts": 2222,
-    "total_min": 8375.0,
+    "total_min": 8374.0,
     "is_star": false
   },
   {
@@ -36158,7 +36158,7 @@
     "start": "1993-94",
     "end": "2000-01",
     "total_pts": 2647,
-    "total_min": 7596.0,
+    "total_min": 7595.0,
     "is_star": false
   },
   {
@@ -36284,7 +36284,7 @@
     "start": "1990-91",
     "end": "2004-05",
     "total_pts": 3825,
-    "total_min": 12225.0,
+    "total_min": 12228.0,
     "is_star": false
   },
   {
@@ -36311,7 +36311,7 @@
     "start": "1987-88",
     "end": "2003-04",
     "total_pts": 18940,
-    "total_min": 41068.0,
+    "total_min": 41074.0,
     "is_star": true
   },
   {
@@ -36338,7 +36338,7 @@
     "start": "2000-01",
     "end": "2000-01",
     "total_pts": 15,
-    "total_min": 44.0,
+    "total_min": 45.0,
     "is_star": false
   },
   {
@@ -36347,7 +36347,7 @@
     "start": "1989-90",
     "end": "2000-01",
     "total_pts": 10544,
-    "total_min": 24502.0,
+    "total_min": 24507.0,
     "is_star": true
   },
   {
@@ -36392,7 +36392,7 @@
     "start": "1998-99",
     "end": "2010-11",
     "total_pts": 638,
-    "total_min": 2275.0,
+    "total_min": 2273.0,
     "is_star": false
   },
   {
@@ -36428,7 +36428,7 @@
     "start": "1992-93",
     "end": "2003-04",
     "total_pts": 4676,
-    "total_min": 13559.0,
+    "total_min": 13551.0,
     "is_star": false
   },
   {
@@ -36455,7 +36455,7 @@
     "start": "2004-05",
     "end": "2014-15",
     "total_pts": 4183,
-    "total_min": 12150.0,
+    "total_min": 12149.0,
     "is_star": false
   },
   {
@@ -36635,7 +36635,7 @@
     "start": "1998-99",
     "end": "2006-07",
     "total_pts": 1892,
-    "total_min": 5113.0,
+    "total_min": 5340.0,
     "is_star": false
   },
   {
@@ -36653,7 +36653,7 @@
     "start": "1996-97",
     "end": "2005-06",
     "total_pts": 5327,
-    "total_min": 15944.0,
+    "total_min": 15943.0,
     "is_star": false
   },
   {
@@ -36662,7 +36662,7 @@
     "start": "2001-02",
     "end": "2013-14",
     "total_pts": 8408,
-    "total_min": 30004.0,
+    "total_min": 30008.0,
     "is_star": false
   },
   {
@@ -36680,7 +36680,7 @@
     "start": "1996-97",
     "end": "2003-04",
     "total_pts": 97,
-    "total_min": 298.0,
+    "total_min": 296.0,
     "is_star": false
   },
   {
@@ -36725,7 +36725,7 @@
     "start": "1992-93",
     "end": "2010-11",
     "total_pts": 28596,
-    "total_min": 41917.0,
+    "total_min": 41919.0,
     "is_star": true
   },
   {
@@ -36734,7 +36734,7 @@
     "start": "1996-97",
     "end": "2007-08",
     "total_pts": 15028,
-    "total_min": 28883.0,
+    "total_min": 28885.0,
     "is_star": true
   },
   {
@@ -36752,7 +36752,7 @@
     "start": "1994-95",
     "end": "1997-98",
     "total_pts": 1974,
-    "total_min": 4532.0,
+    "total_min": 4533.0,
     "is_star": false
   },
   {
@@ -36770,7 +36770,7 @@
     "start": "2004-05",
     "end": "2018-19",
     "total_pts": 5231,
-    "total_min": 17187.0,
+    "total_min": 17193.0,
     "is_star": false
   },
   {
@@ -36788,7 +36788,7 @@
     "start": "1993-94",
     "end": "2004-05",
     "total_pts": 6752,
-    "total_min": 19531.0,
+    "total_min": 19523.0,
     "is_star": false
   },
   {
@@ -36797,7 +36797,7 @@
     "start": "1989-90",
     "end": "2002-03",
     "total_pts": 15347,
-    "total_min": 29299.0,
+    "total_min": 29293.0,
     "is_star": true
   },
   {
@@ -36815,7 +36815,7 @@
     "start": "1999-00",
     "end": "2014-15",
     "total_pts": 17700,
-    "total_min": 40098.0,
+    "total_min": 40095.0,
     "is_star": true
   },
   {
@@ -36824,7 +36824,7 @@
     "start": "1995-96",
     "end": "1998-99",
     "total_pts": 851,
-    "total_min": 2352.0,
+    "total_min": 2345.0,
     "is_star": false
   },
   {
@@ -36842,7 +36842,7 @@
     "start": "1996-97",
     "end": "2001-02",
     "total_pts": 189,
-    "total_min": 629.0,
+    "total_min": 626.0,
     "is_star": false
   },
   {
@@ -36860,7 +36860,7 @@
     "start": "1997-98",
     "end": "1997-98",
     "total_pts": 4,
-    "total_min": 9.0,
+    "total_min": 8.0,
     "is_star": false
   },
   {
@@ -36923,7 +36923,7 @@
     "start": "1989-90",
     "end": "2000-01",
     "total_pts": 8425,
-    "total_min": 21146.0,
+    "total_min": 21141.0,
     "is_star": false
   },
   {
@@ -37094,7 +37094,7 @@
     "start": "2000-01",
     "end": "2006-07",
     "total_pts": 1390,
-    "total_min": 3337.0,
+    "total_min": 3339.0,
     "is_star": false
   },
   {
@@ -37139,7 +37139,7 @@
     "start": "2002-03",
     "end": "2007-08",
     "total_pts": 2469,
-    "total_min": 7069.0,
+    "total_min": 7063.0,
     "is_star": false
   },
   {
@@ -37193,7 +37193,7 @@
     "start": "2000-01",
     "end": "2002-03",
     "total_pts": 68,
-    "total_min": 303.0,
+    "total_min": 300.0,
     "is_star": false
   },
   {
@@ -37202,7 +37202,7 @@
     "start": "2001-02",
     "end": "2008-09",
     "total_pts": 3096,
-    "total_min": 8551.0,
+    "total_min": 8556.0,
     "is_star": false
   },
   {
@@ -37265,7 +37265,7 @@
     "start": "1991-92",
     "end": "2005-06",
     "total_pts": 7990,
-    "total_min": 21659.0,
+    "total_min": 21642.0,
     "is_star": false
   },
   {
@@ -37373,7 +37373,7 @@
     "start": "1991-92",
     "end": "1999-00",
     "total_pts": 2555,
-    "total_min": 5869.0,
+    "total_min": 5873.0,
     "is_star": false
   },
   {
@@ -37463,7 +37463,7 @@
     "start": "2000-01",
     "end": "2013-14",
     "total_pts": 12976,
-    "total_min": 27397.0,
+    "total_min": 27390.0,
     "is_star": false
   },
   {
@@ -37499,7 +37499,7 @@
     "start": "1996-97",
     "end": "2008-09",
     "total_pts": 16297,
-    "total_min": 31889.0,
+    "total_min": 31914.0,
     "is_star": true
   },
   {
@@ -37526,7 +37526,7 @@
     "start": "2003-04",
     "end": "2015-16",
     "total_pts": 5662,
-    "total_min": 20820.0,
+    "total_min": 20817.0,
     "is_star": false
   },
   {
@@ -37589,7 +37589,7 @@
     "start": "1999-00",
     "end": "2007-08",
     "total_pts": 10446,
-    "total_min": 21629.0,
+    "total_min": 21633.0,
     "is_star": true
   },
   {
@@ -37598,7 +37598,7 @@
     "start": "2000-01",
     "end": "2001-02",
     "total_pts": 24,
-    "total_min": 182.0,
+    "total_min": 181.0,
     "is_star": false
   },
   {
@@ -37661,7 +37661,7 @@
     "start": "1990-91",
     "end": "1998-99",
     "total_pts": 739,
-    "total_min": 2282.0,
+    "total_min": 2272.0,
     "is_star": false
   },
   {
@@ -37688,7 +37688,7 @@
     "start": "1988-89",
     "end": "2002-03",
     "total_pts": 5437,
-    "total_min": 16203.0,
+    "total_min": 16200.0,
     "is_star": false
   },
   {
@@ -37724,7 +37724,7 @@
     "start": "1996-97",
     "end": "2013-14",
     "total_pts": 17387,
-    "total_min": 38073.0,
+    "total_min": 38075.0,
     "is_star": true
   },
   {
@@ -37796,7 +37796,7 @@
     "start": "2001-02",
     "end": "2009-10",
     "total_pts": 1817,
-    "total_min": 5991.0,
+    "total_min": 5997.0,
     "is_star": false
   },
   {
@@ -37805,7 +37805,7 @@
     "start": "1991-92",
     "end": "2004-05",
     "total_pts": 13430,
-    "total_min": 28857.0,
+    "total_min": 28844.0,
     "is_star": false
   },
   {
@@ -37832,7 +37832,7 @@
     "start": "1990-91",
     "end": "1998-99",
     "total_pts": 473,
-    "total_min": 2051.0,
+    "total_min": 2050.0,
     "is_star": false
   },
   {
@@ -37841,7 +37841,7 @@
     "start": "2000-01",
     "end": "2008-09",
     "total_pts": 4582,
-    "total_min": 10804.0,
+    "total_min": 10800.0,
     "is_star": false
   },
   {
@@ -37922,7 +37922,7 @@
     "start": "2003-04",
     "end": "2011-12",
     "total_pts": 4797,
-    "total_min": 11885.0,
+    "total_min": 11894.0,
     "is_star": false
   },
   {
@@ -38021,7 +38021,7 @@
     "start": "2002-03",
     "end": "2004-05",
     "total_pts": 173,
-    "total_min": 516.0,
+    "total_min": 510.0,
     "is_star": false
   },
   {
@@ -38066,7 +38066,7 @@
     "start": "1997-98",
     "end": "2002-03",
     "total_pts": 1830,
-    "total_min": 4808.0,
+    "total_min": 4804.0,
     "is_star": false
   },
   {
@@ -38210,7 +38210,7 @@
     "start": "2001-02",
     "end": "2005-06",
     "total_pts": 472,
-    "total_min": 1934.0,
+    "total_min": 1940.0,
     "is_star": false
   },
   {
@@ -38246,7 +38246,7 @@
     "start": "2000-01",
     "end": "2000-01",
     "total_pts": 0,
-    "total_min": 13.0,
+    "total_min": 12.0,
     "is_star": false
   },
   {
@@ -38264,7 +38264,7 @@
     "start": "1991-92",
     "end": "2001-02",
     "total_pts": 9994,
-    "total_min": 21546.0,
+    "total_min": 21554.0,
     "is_star": true
   },
   {
@@ -38336,7 +38336,7 @@
     "start": "1982-83",
     "end": "1999-00",
     "total_pts": 19460,
-    "total_min": 33895.0,
+    "total_min": 33893.0,
     "is_star": true
   },
   {
@@ -38345,7 +38345,7 @@
     "start": "1989-90",
     "end": "2000-01",
     "total_pts": 3061,
-    "total_min": 10369.0,
+    "total_min": 10370.0,
     "is_star": false
   },
   {
@@ -38408,7 +38408,7 @@
     "start": "1990-91",
     "end": "2000-01",
     "total_pts": 7175,
-    "total_min": 16424.0,
+    "total_min": 16423.0,
     "is_star": false
   },
   {
@@ -38417,7 +38417,7 @@
     "start": "1985-86",
     "end": "2001-02",
     "total_pts": 15586,
-    "total_min": 35355.0,
+    "total_min": 35358.0,
     "is_star": true
   },
   {
@@ -38534,7 +38534,7 @@
     "start": "1995-96",
     "end": "2010-11",
     "total_pts": 5809,
-    "total_min": 18851.0,
+    "total_min": 20501.0,
     "is_star": true
   },
   {
@@ -38543,7 +38543,7 @@
     "start": "2003-04",
     "end": "2004-05",
     "total_pts": 149,
-    "total_min": 687.0,
+    "total_min": 686.0,
     "is_star": false
   },
   {
@@ -38588,7 +38588,7 @@
     "start": "1995-96",
     "end": "1999-00",
     "total_pts": 107,
-    "total_min": 343.0,
+    "total_min": 344.0,
     "is_star": false
   },
   {
@@ -38651,7 +38651,7 @@
     "start": "1983-84",
     "end": "1998-99",
     "total_pts": 11834,
-    "total_min": 24873.0,
+    "total_min": 24875.0,
     "is_star": false
   },
   {
@@ -38687,7 +38687,7 @@
     "start": "2001-02",
     "end": "2004-05",
     "total_pts": 527,
-    "total_min": 1653.0,
+    "total_min": 1646.0,
     "is_star": false
   },
   {
@@ -38705,7 +38705,7 @@
     "start": "1994-95",
     "end": "1997-98",
     "total_pts": 299,
-    "total_min": 940.0,
+    "total_min": 939.0,
     "is_star": false
   },
   {
@@ -38714,7 +38714,7 @@
     "start": "1997-98",
     "end": "2015-16",
     "total_pts": 26496,
-    "total_min": 47367.0,
+    "total_min": 47379.0,
     "is_star": true
   },
   {
@@ -38732,7 +38732,7 @@
     "start": "1989-90",
     "end": "2002-03",
     "total_pts": 15373,
-    "total_min": 30628.0,
+    "total_min": 30621.0,
     "is_star": true
   },
   {
@@ -38750,7 +38750,7 @@
     "start": "1999-00",
     "end": "2001-02",
     "total_pts": 68,
-    "total_min": 261.0,
+    "total_min": 264.0,
     "is_star": false
   },
   {
@@ -38759,7 +38759,7 @@
     "start": "1986-87",
     "end": "1997-98",
     "total_pts": 1259,
-    "total_min": 3758.0,
+    "total_min": 3756.0,
     "is_star": false
   },
   {
@@ -38768,7 +38768,7 @@
     "start": "1989-90",
     "end": "1999-00",
     "total_pts": 2182,
-    "total_min": 5253.0,
+    "total_min": 5252.0,
     "is_star": false
   },
   {
@@ -38813,7 +38813,7 @@
     "start": "1997-98",
     "end": "2009-10",
     "total_pts": 9454,
-    "total_min": 21343.0,
+    "total_min": 21339.0,
     "is_star": false
   },
   {
@@ -38822,7 +38822,7 @@
     "start": "1999-00",
     "end": "1999-00",
     "total_pts": 54,
-    "total_min": 137.0,
+    "total_min": 139.0,
     "is_star": false
   },
   {
@@ -38867,7 +38867,7 @@
     "start": "2002-03",
     "end": "2002-03",
     "total_pts": 11,
-    "total_min": 35.0,
+    "total_min": 34.0,
     "is_star": false
   },
   {
@@ -38885,7 +38885,7 @@
     "start": "1998-99",
     "end": "1999-00",
     "total_pts": 241,
-    "total_min": 698.0,
+    "total_min": 699.0,
     "is_star": false
   },
   {
@@ -38930,7 +38930,7 @@
     "start": "1992-93",
     "end": "2000-01",
     "total_pts": 5917,
-    "total_min": 12217.0,
+    "total_min": 12216.0,
     "is_star": false
   },
   {
@@ -38939,7 +38939,7 @@
     "start": "1996-97",
     "end": "2000-01",
     "total_pts": 835,
-    "total_min": 2497.0,
+    "total_min": 2499.0,
     "is_star": false
   },
   {
@@ -38957,7 +38957,7 @@
     "start": "1999-00",
     "end": "2002-03",
     "total_pts": 1369,
-    "total_min": 3438.0,
+    "total_min": 3433.0,
     "is_star": false
   },
   {
@@ -39092,7 +39092,7 @@
     "start": "1992-93",
     "end": "2004-05",
     "total_pts": 9895,
-    "total_min": 23558.0,
+    "total_min": 23557.0,
     "is_star": true
   },
   {
@@ -39101,7 +39101,7 @@
     "start": "1989-90",
     "end": "2000-01",
     "total_pts": 3617,
-    "total_min": 10418.0,
+    "total_min": 10420.0,
     "is_star": false
   },
   {
@@ -39380,7 +39380,7 @@
     "start": "1993-94",
     "end": "2005-06",
     "total_pts": 9810,
-    "total_min": 22215.0,
+    "total_min": 22213.0,
     "is_star": false
   },
   {
@@ -39389,7 +39389,7 @@
     "start": "2004-05",
     "end": "2017-18",
     "total_pts": 6654,
-    "total_min": 18053.0,
+    "total_min": 18048.0,
     "is_star": false
   },
   {
@@ -39398,7 +39398,7 @@
     "start": "1997-98",
     "end": "2011-12",
     "total_pts": 5082,
-    "total_min": 17650.0,
+    "total_min": 17661.0,
     "is_star": false
   },
   {
@@ -39461,7 +39461,7 @@
     "start": "1996-97",
     "end": "2005-06",
     "total_pts": 4957,
-    "total_min": 11704.0,
+    "total_min": 11710.0,
     "is_star": false
   },
   {
@@ -39470,7 +39470,7 @@
     "start": "1994-95",
     "end": "1997-98",
     "total_pts": 1140,
-    "total_min": 2223.0,
+    "total_min": 2222.0,
     "is_star": false
   },
   {
@@ -39515,7 +39515,7 @@
     "start": "1990-91",
     "end": "2004-05",
     "total_pts": 4238,
-    "total_min": 12290.0,
+    "total_min": 12272.0,
     "is_star": false
   },
   {
@@ -39542,7 +39542,7 @@
     "start": "2001-02",
     "end": "2018-19",
     "total_pts": 19473,
-    "total_min": 38279.0,
+    "total_min": 38292.0,
     "is_star": true
   },
   {
@@ -39569,7 +39569,7 @@
     "start": "1990-91",
     "end": "2000-01",
     "total_pts": 2504,
-    "total_min": 7296.0,
+    "total_min": 7295.0,
     "is_star": false
   },
   {
@@ -39641,7 +39641,7 @@
     "start": "2003-04",
     "end": "2004-05",
     "total_pts": 46,
-    "total_min": 175.0,
+    "total_min": 172.0,
     "is_star": false
   },
   {
@@ -39695,7 +39695,7 @@
     "start": "1997-98",
     "end": "2011-12",
     "total_pts": 18381,
-    "total_min": 30657.0,
+    "total_min": 30672.0,
     "is_star": true
   },
   {
@@ -39713,7 +39713,7 @@
     "start": "1992-93",
     "end": "2003-04",
     "total_pts": 5943,
-    "total_min": 12107.0,
+    "total_min": 12106.0,
     "is_star": false
   },
   {
@@ -39740,7 +39740,7 @@
     "start": "1995-96",
     "end": "2004-05",
     "total_pts": 5376,
-    "total_min": 15160.0,
+    "total_min": 15151.0,
     "is_star": false
   },
   {
@@ -39767,7 +39767,7 @@
     "start": "2003-04",
     "end": "2003-04",
     "total_pts": 123,
-    "total_min": 508.0,
+    "total_min": 510.0,
     "is_star": false
   },
   {
@@ -39776,7 +39776,7 @@
     "start": "1996-97",
     "end": "2002-03",
     "total_pts": 1276,
-    "total_min": 4569.0,
+    "total_min": 4568.0,
     "is_star": false
   },
   {
@@ -39821,7 +39821,7 @@
     "start": "1997-98",
     "end": "1998-99",
     "total_pts": 151,
-    "total_min": 427.0,
+    "total_min": 430.0,
     "is_star": false
   },
   {
@@ -39884,7 +39884,7 @@
     "start": "2001-02",
     "end": "2004-05",
     "total_pts": 301,
-    "total_min": 1233.0,
+    "total_min": 1216.0,
     "is_star": false
   },
   {
@@ -39929,7 +39929,7 @@
     "start": "2001-02",
     "end": "2009-10",
     "total_pts": 3741,
-    "total_min": 16279.0,
+    "total_min": 16278.0,
     "is_star": false
   },
   {
@@ -39983,7 +39983,7 @@
     "start": "2004-05",
     "end": "2021-22",
     "total_pts": 11593,
-    "total_min": 32956.0,
+    "total_min": 32952.0,
     "is_star": false
   },
   {
@@ -40141,7 +40141,7 @@
   },
   {
     "id": 1641774,
-    "name": "Tristan Vukcevic",
+    "name": "Tristan Vuk\u010devi\u0107",
     "start": "2023-24",
     "end": "2025-26",
     "total_pts": 856,
@@ -40172,7 +40172,7 @@
     "start": "2003-04",
     "end": "2003-04",
     "total_pts": 11,
-    "total_min": 34.0,
+    "total_min": 35.0,
     "is_star": false
   },
   {
@@ -40208,7 +40208,7 @@
     "start": "1997-98",
     "end": "2007-08",
     "total_pts": 4637,
-    "total_min": 11284.0,
+    "total_min": 11304.0,
     "is_star": false
   },
   {
@@ -40217,7 +40217,7 @@
     "start": "2001-02",
     "end": "2012-13",
     "total_pts": 7860,
-    "total_min": 19921.0,
+    "total_min": 19937.0,
     "is_star": false
   },
   {
@@ -40505,7 +40505,7 @@
     "start": "1990-91",
     "end": "2003-04",
     "total_pts": 7532,
-    "total_min": 22386.0,
+    "total_min": 22396.0,
     "is_star": true
   },
   {
@@ -40514,7 +40514,7 @@
     "start": "1998-99",
     "end": "2001-02",
     "total_pts": 2431,
-    "total_min": 6660.0,
+    "total_min": 6661.0,
     "is_star": false
   },
   {
@@ -40532,7 +40532,7 @@
     "start": "1998-99",
     "end": "2008-09",
     "total_pts": 4710,
-    "total_min": 12568.0,
+    "total_min": 12578.0,
     "is_star": false
   },
   {
@@ -40559,7 +40559,7 @@
     "start": "2001-02",
     "end": "2019-20",
     "total_pts": 9509,
-    "total_min": 31622.0,
+    "total_min": 31623.0,
     "is_star": true
   },
   {
@@ -40586,7 +40586,7 @@
     "start": "1995-96",
     "end": "2000-01",
     "total_pts": 1728,
-    "total_min": 4740.0,
+    "total_min": 4738.0,
     "is_star": false
   },
   {
@@ -40613,7 +40613,7 @@
     "start": "2003-04",
     "end": "2022-23",
     "total_pts": 6586,
-    "total_min": 21724.0,
+    "total_min": 21726.0,
     "is_star": false
   },
   {
@@ -40748,7 +40748,7 @@
     "start": "1988-89",
     "end": "2000-01",
     "total_pts": 10912,
-    "total_min": 24318.0,
+    "total_min": 24321.0,
     "is_star": false
   },
   {
@@ -40793,7 +40793,7 @@
     "start": "1991-92",
     "end": "2001-02",
     "total_pts": 2542,
-    "total_min": 5755.0,
+    "total_min": 5753.0,
     "is_star": false
   },
   {
@@ -40829,7 +40829,7 @@
     "start": "2004-05",
     "end": "2007-08",
     "total_pts": 643,
-    "total_min": 2350.0,
+    "total_min": 2357.0,
     "is_star": false
   },
   {
@@ -40838,7 +40838,7 @@
     "start": "1993-94",
     "end": "2005-06",
     "total_pts": 11839,
-    "total_min": 25724.0,
+    "total_min": 25745.0,
     "is_star": true
   },
   {
@@ -40856,7 +40856,7 @@
     "start": "1998-99",
     "end": "2019-20",
     "total_pts": 25728,
-    "total_min": 46371.0,
+    "total_min": 46385.0,
     "is_star": true
   },
   {
@@ -40883,7 +40883,7 @@
     "start": "1987-88",
     "end": "1997-98",
     "total_pts": 3311,
-    "total_min": 9363.0,
+    "total_min": 9366.0,
     "is_star": false
   },
   {
@@ -40919,7 +40919,7 @@
     "start": "2002-03",
     "end": "2002-03",
     "total_pts": 406,
-    "total_min": 1381.0,
+    "total_min": 1379.0,
     "is_star": false
   },
   {
@@ -40946,7 +40946,7 @@
     "start": "1988-89",
     "end": "2001-02",
     "total_pts": 7038,
-    "total_min": 19205.0,
+    "total_min": 19206.0,
     "is_star": false
   },
   {
@@ -40955,7 +40955,7 @@
     "start": "1996-97",
     "end": "2006-07",
     "total_pts": 3995,
-    "total_min": 11612.0,
+    "total_min": 11607.0,
     "is_star": false
   },
   {
@@ -40973,7 +40973,7 @@
     "start": "1989-90",
     "end": "2004-05",
     "total_pts": 13398,
-    "total_min": 33838.0,
+    "total_min": 33828.0,
     "is_star": true
   },
   {
@@ -40982,7 +40982,7 @@
     "start": "2001-02",
     "end": "2012-13",
     "total_pts": 5879,
-    "total_min": 16164.0,
+    "total_min": 16176.0,
     "is_star": false
   },
   {
@@ -40991,7 +40991,7 @@
     "start": "1998-99",
     "end": "2003-04",
     "total_pts": 1118,
-    "total_min": 3728.0,
+    "total_min": 3724.0,
     "is_star": false
   },
   {
@@ -41036,7 +41036,7 @@
     "start": "1999-00",
     "end": "2001-02",
     "total_pts": 1381,
-    "total_min": 3789.0,
+    "total_min": 3784.0,
     "is_star": false
   },
   {
@@ -41045,7 +41045,7 @@
     "start": "1995-96",
     "end": "2005-06",
     "total_pts": 6745,
-    "total_min": 15345.0,
+    "total_min": 15356.0,
     "is_star": false
   },
   {
@@ -41153,7 +41153,7 @@
     "start": "1999-00",
     "end": "2008-09",
     "total_pts": 9195,
-    "total_min": 20059.0,
+    "total_min": 20066.0,
     "is_star": true
   },
   {
@@ -41243,7 +41243,7 @@
     "start": "1992-93",
     "end": "2002-03",
     "total_pts": 8385,
-    "total_min": 18822.0,
+    "total_min": 18830.0,
     "is_star": false
   },
   {
@@ -41333,7 +41333,7 @@
     "start": "1996-97",
     "end": "2005-06",
     "total_pts": 3056,
-    "total_min": 10372.0,
+    "total_min": 10366.0,
     "is_star": false
   },
   {
@@ -41522,7 +41522,7 @@
     "start": "1999-00",
     "end": "1999-00",
     "total_pts": 4,
-    "total_min": 41.0,
+    "total_min": 40.0,
     "is_star": false
   },
   {
@@ -41621,7 +41621,7 @@
     "start": "1994-95",
     "end": "2004-05",
     "total_pts": 8192,
-    "total_min": 20737.0,
+    "total_min": 20736.0,
     "is_star": false
   },
   {
@@ -41729,7 +41729,7 @@
     "start": "1988-89",
     "end": "2000-01",
     "total_pts": 3740,
-    "total_min": 12361.0,
+    "total_min": 12364.0,
     "is_star": false
   },
   {
@@ -41774,7 +41774,7 @@
     "start": "1999-00",
     "end": "2001-02",
     "total_pts": 379,
-    "total_min": 1207.0,
+    "total_min": 1200.0,
     "is_star": false
   },
   {
@@ -41801,7 +41801,7 @@
     "start": "1997-98",
     "end": "1998-99",
     "total_pts": 14,
-    "total_min": 201.0,
+    "total_min": 202.0,
     "is_star": false
   },
   {
@@ -41837,7 +41837,7 @@
     "start": "1990-91",
     "end": "1998-99",
     "total_pts": 3243,
-    "total_min": 6668.0,
+    "total_min": 6666.0,
     "is_star": false
   },
   {
@@ -42107,7 +42107,7 @@
     "start": "1985-86",
     "end": "1997-98",
     "total_pts": 13606,
-    "total_min": 25204.0,
+    "total_min": 25202.0,
     "is_star": true
   },
   {
@@ -42206,7 +42206,7 @@
     "start": "2002-03",
     "end": "2010-11",
     "total_pts": 9247,
-    "total_min": 15819.0,
+    "total_min": 15840.0,
     "is_star": true
   },
   {
@@ -42233,7 +42233,7 @@
     "start": "1994-95",
     "end": "1997-98",
     "total_pts": 233,
-    "total_min": 1004.0,
+    "total_min": 1003.0,
     "is_star": false
   },
   {
@@ -42386,7 +42386,7 @@
     "start": "2001-02",
     "end": "2017-18",
     "total_pts": 18578,
-    "total_min": 34619.0,
+    "total_min": 34623.0,
     "is_star": true
   },
   {
@@ -42404,7 +42404,7 @@
     "start": "1994-95",
     "end": "2000-01",
     "total_pts": 1233,
-    "total_min": 3607.0,
+    "total_min": 3603.0,
     "is_star": false
   },
   {
@@ -42413,7 +42413,7 @@
     "start": "2003-04",
     "end": "2005-06",
     "total_pts": 640,
-    "total_min": 1551.0,
+    "total_min": 1556.0,
     "is_star": false
   },
   {
@@ -42440,7 +42440,7 @@
     "start": "2003-04",
     "end": "2018-19",
     "total_pts": 7414,
-    "total_min": 22235.0,
+    "total_min": 22233.0,
     "is_star": false
   },
   {
@@ -42485,7 +42485,7 @@
     "start": "2000-01",
     "end": "2005-06",
     "total_pts": 585,
-    "total_min": 1555.0,
+    "total_min": 1556.0,
     "is_star": false
   },
   {
@@ -42539,7 +42539,7 @@
     "start": "2003-04",
     "end": "2005-06",
     "total_pts": 561,
-    "total_min": 1582.0,
+    "total_min": 1574.0,
     "is_star": false
   },
   {
@@ -42548,7 +42548,7 @@
     "start": "1997-98",
     "end": "2010-11",
     "total_pts": 10976,
-    "total_min": 22965.0,
+    "total_min": 22967.0,
     "is_star": true
   },
   {
