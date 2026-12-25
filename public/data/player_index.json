@@ -30204,6 +30204,15 @@
     "is_star": false
   },
   {
+    "id": 1628420,
+    "name": "Monte Morris",
+    "start": "2017-18",
+    "end": "2025-26",
+    "total_pts": 3998,
+    "total_min": 9875.0,
+    "is_star": false
+  },
+  {
     "id": 78361,
     "name": "Monte Towe",
     "start": "1976-77",
@@ -30228,15 +30237,6 @@
     "end": "2002-03",
     "total_pts": 2884,
     "total_min": 7629.0,
-    "is_star": false
-  },
-  {
-    "id": 1628420,
-    "name": "Mont\u00e9 Morris",
-    "start": "2017-18",
-    "end": "2025-26",
-    "total_pts": 3998,
-    "total_min": 9875.0,
     "is_star": false
   },
   {
